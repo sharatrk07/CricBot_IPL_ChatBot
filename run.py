@@ -57,3 +57,4 @@ if __name__ == "__main__":
 
 # source CricBot_env/bin/activate
 # python run.py
+# deactivate
