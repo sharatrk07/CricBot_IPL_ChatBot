@@ -1,0 +1,36 @@
+/* Mobile-first responsive styles */
+@media (max-width: 640px) {
+  .message-container {
+    max-width: 90% !important;
+  }
+
+  .greeting-container {
+    padding: 1rem !important;
+  }
+
+  .greeting-box {
+    padding: 1.5rem !important;
+  }
+
+  .user-dropdown {
+    width: 10rem !important;
+  }
+}
+
+/* Tablet styles */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .message-container {
+    max-width: 75% !important;
+  }
+}
+
+/* Ensure footer input is usable on mobile */
+@media (max-width: 480px) {
+  .footer-input {
+    padding: 0.5rem !important;
+  }
+
+  .send-button {
+    padding: 0.5rem !important;
+  }
+}

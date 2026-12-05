@@ -1,0 +1,67 @@
+
+# ===================================
+# Rasa
+# ===================================
+.rasa/
+models/
+
+# ===================================
+# Python
+# ===================================
+CricBot_env/
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# ===================================
+# Node.js / React
+# ===================================
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ===================================
+# Environment variables and secrets
+# ===================================
+.env
+.env.*
+!.env.example
+
+credentials.yml
+secrets.yml
+
+# ===================================
+# Firebase sensitive files
+# ===================================
+.firebase/
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+firebase-debug.log
+
+# ===================================
+# Logs and temporary files
+# ===================================
+*.log
+*.tmp
+*.bak
+
+# ===================================
+# macOS
+# ===================================
+.DS_Store
+.AppleDouble
+
+# ===================================
+# VS Code / IDE
+# ===================================
+.idea/
+.vscode/*
+!.vscode/extensions.json
