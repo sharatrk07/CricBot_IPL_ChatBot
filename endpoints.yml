@@ -1,0 +1,3 @@
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+  timeout: 120  # increase from default 30s to 120s
