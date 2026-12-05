@@ -24,7 +24,7 @@ def run_all_commands():
     # Start frontend (npm start)
     frontend_process = subprocess.Popen(
         ["npm", "start"],
-        cwd="/Users/sharatrk/Desktop/CricBot/frontend",
+        cwd="/Users/sharatrk/Desktop/PERSONAL/CricBot/frontend",
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE
     )
@@ -32,10 +32,13 @@ def run_all_commands():
 
     # Start Flask script
     flask_process = subprocess.Popen(
-        ["/Users/sharatrk/Desktop/CricBot/CricBot_env/bin/python", "/Users/sharatrk/Desktop/CricBot/cricinfo/Flask_Connect.py"],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE
-    )
+    [
+        "/Users/sharatrk/Desktop/PERSONAL/CricBot/CricBot_env/bin/python",
+        "/Users/sharatrk/Desktop/PERSONAL/CricBot/cricinfo/Flask_Connect.py"
+    ],
+    stdout=subprocess.PIPE,
+    stderr=subprocess.PIPE
+)
     print("✅ Flask script started")
 
     # Keep the script running so subprocesses don’t terminate
@@ -51,3 +54,6 @@ def run_all_commands():
 
 if __name__ == "__main__":
     run_all_commands()
+
+# source CricBot_env/bin/activate
+# python run.py

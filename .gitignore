@@ -65,3 +65,4 @@ firebase-debug.log
 .idea/
 .vscode/*
 !.vscode/extensions.json
+CricBot_env_old/
