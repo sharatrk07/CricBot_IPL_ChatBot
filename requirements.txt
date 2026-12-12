@@ -1,0 +1,21 @@
+# Runtime + dev dependencies for CricBot (Python 3.8, Rasa 3.6.x).
+# Rasa itself (rasa==3.6.21, rasa-sdk==3.6.2) is installed separately; the
+# pins below are chosen to stay compatible with its tensorflow 2.12 / protobuf 4.x.
+
+# Action server (Firestore)
+firebase-admin==6.2.0
+google-cloud-firestore==2.13.1
+protobuf==4.23.3
+
+# NLU pipeline (LanguageModelFeaturizer -> DistilBERT)
+transformers==4.29.2
+
+# Gateway
+flask==3.0.3
+flask-cors==5.0.0
+requests>=2.31,<3
+python-dotenv==1.0.1
+
+# Tests
+pytest==8.3.5
+pytest-mock==3.14.1

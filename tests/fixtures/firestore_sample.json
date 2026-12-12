@@ -1,0 +1,2732 @@
+{
+"1000_to_8000_Runs": [
+{
+"Player": "Francois du Plessis  ",
+"Innings_to_Score": "94",
+"Rank": "5",
+"Runs": "3023",
+"Career_Runs": "4571",
+"Team(s)": "CSK, RPS, RCB",
+"Career_Average": "35.99",
+"Fastest_to_Score": "3000",
+"Matches": "145"
+},
+{
+"Player": "Rahul Dravid  ",
+"Innings_to_Score": "41",
+"Rank": "41",
+"Runs": "1007",
+"Career_Runs": "2174",
+"Team(s)": "RCB, RR",
+"Career_Average": "28.23",
+"Fastest_to_Score": "1000",
+"Matches": "89"
+}
+],
+"2008_2012_Bowler_Impact": [
+{
+"Maidens": "0",
+"Player": "J R Hopes",
+"Best_Bowling": "2/2",
+"Season": "2008",
+"Runs": "276",
+"Wickets": "7",
+"Matches": "11",
+"Innings": "11",
+"Team": "Punjab Kings",
+"Average": "39.43",
+"4_wickets": "0",
+"Economy_Rate": "9.86",
+"Overs": "28.0",
+"Strike_Rate": "24.00"
+},
+{
+"Maidens": "0",
+"Player": "S Nadeem",
+"Best_Bowling": "3/16",
+"Season": "2012",
+"Runs": "318",
+"Wickets": "8",
+"Matches": "12",
+"Innings": "12",
+"Team": "Delhi Capitals",
+"Average": "39.75",
+"4_wickets": "0",
+"Economy_Rate": "7.07",
+"Overs": "45.0",
+"Strike_Rate": "33.75"
+}
+],
+"2013_2016_Bowler_Impact": [
+{
+"Maidens": "0",
+"Player": "B E Hendricks",
+"4_Wickets": "0",
+"Season": "2015",
+"Best_Bowling": "2/40",
+"Runs": "109",
+"Wickets": "5",
+"Matches": "4",
+"Innings": "4",
+"Team": "Punjab Kings",
+"Average": "21.80",
+"Economy_Rate": "8.38",
+"Overs": "13.0",
+"Strike_Rate": "15.60"
+},
+{
+"Maidens": "0",
+"Player": "A N Ahmed",
+"4_Wickets": "0",
+"Season": "2014",
+"Best_Bowling": "1/18",
+"Runs": "113",
+"Wickets": "3",
+"Matches": "4",
+"Innings": "4",
+"Team": "Royal Challengers Bengaluru",
+"Average": "37.67",
+"Economy_Rate": "7.88",
+"Overs": "14.2",
+"Strike_Rate": "28.67"
+}
+],
+"2017_2021_Bowler_Impact": [
+{
+"Maidens": "0",
+"Player": "B Kumar",
+"4_Wickets": "0",
+"Season": "2020",
+"Best_Bowling": "2/25",
+"Runs": "99",
+"Wickets": "3",
+"Matches": "4",
+"Innings": "4",
+"Team": "Sunrisers Hyderabad",
+"Average": "33.00",
+"Economy_Rate": "6.99",
+"Overs": "14.1",
+"Strike_Rate": "28.33"
+},
+{
+"Maidens": "0",
+"Player": "R P Meredith",
+"4_Wickets": "0",
+"Season": "2021",
+"Best_Bowling": "1/29",
+"Runs": "169",
+"Wickets": "4",
+"Matches": "5",
+"Innings": "5",
+"Team": "Punjab Kings",
+"Average": "42.25",
+"Economy_Rate": "9.94",
+"Overs": "17.0",
+"Strike_Rate": "25.50"
+}
+],
+"2022_2024_Bowler_Impact": [
+{
+"Maidens": "0",
+"Player": "K R Sen",
+"4_Wickets": "0",
+"Season": "2023",
+"Best_Bowling": "0/8",
+"Runs": "28",
+"Wickets": "0",
+"Matches": "2",
+"Innings": "2",
+"Team": "Rajasthan Royals",
+"Average": "",
+"Economy_Rate": "9.33",
+"Overs": "3.0",
+"Strike_Rate": ""
+},
+{
+"Maidens": "0",
+"Player": "K A Pollard",
+"4_Wickets": "0",
+"Season": "2022",
+"Best_Bowling": "2/8",
+"Runs": "125",
+"Wickets": "4",
+"Matches": "11",
+"Innings": "6",
+"Team": "Mumbai Indians",
+"Average": "31.25",
+"Economy_Rate": "8.93",
+"Overs": "14.0",
+"Strike_Rate": "21.00"
+}
+],
+"20_to_50_Consecutive_Innings": [
+{
+"Average_Consecutive": "48.06",
+"Strike_Rate_Consecutive": "180.94",
+"Fifties": "6",
+"Fifties_Consecutive": "5",
+"Career": "-2018",
+"Rank": "30",
+"Runs": "993",
+"Consecutive_Innings": "20",
+"Runs_Consecutive": "769",
+"Innings": "32",
+"Average": "38.19",
+"Teams": "RR, RCB, SRH",
+"Player_Name": "Heinrich Klaasen  ",
+"Strike_Rate": "168.31"
+},
+{
+"Average_Consecutive": "54.00",
+"Strike_Rate_Consecutive": "165.96",
+"Fifties": "13",
+"Fifties_Consecutive": "6",
+"Career": "-2012",
+"Rank": "38",
+"Runs": "2924",
+"Consecutive_Innings": "20",
+"Runs_Consecutive": "702",
+"Innings": "124",
+"Average": "35.66",
+"Teams": "KXIP, RR, GTI",
+"Player_Name": "David Andrew Miller  ",
+"Strike_Rate": "139.24"
+}
+],
+"50_On_Debut": [
+{
+"Venue": "Arun Jaitley Stadium",
+"Matches_Played": "30",
+"Player": "Sam Billings",
+"Team": "Delhi Capitals",
+"Opponent": "Kolkata Knight Riders",
+"Rank": "15",
+"Runs": "54",
+"Debut_Date": "30/04/2016"
+},
+{
+"Venue": "Wanderers Stadium",
+"Matches_Played": "184",
+"Player": "David Warner*",
+"Team": "Delhi Capitals",
+"Opponent": "Chennai Super Kings",
+"Rank": "20",
+"Runs": "51",
+"Debut_Date": "02/05/2009"
+}
+],
+"All_Players_Records": [
+{
+"Name": "Sikandar Raza",
+"Wickets": "3",
+"Runs": "182",
+"Team(s)": "KXIP",
+"Batting_Average": "26.00",
+"Bowling_Average": "47.00",
+"Matches": "9"
+},
+{
+"Name": "K J Abbott",
+"Wickets": "2",
+"Runs": "13",
+"Team(s)": "KXIP",
+"Batting_Average": "13.00",
+"Bowling_Average": "88.50",
+"Matches": "5"
+}
+],
+"All_Years_Teams_Performance": [
+{
+"Lost": "5",
+"Season": "2023",
+"Team": "Chennai Super Kings",
+"Abbreviation": "CSK",
+"Won": "10",
+"Short_Name": "Chennai",
+"Not_Result": "1",
+"Played": "16"
+},
+{
+"Lost": "5",
+"Season": "2008",
+"Team": "Kings XI Punjab",
+"Abbreviation": "KXIP",
+"Won": "10",
+"Short_Name": "Punjab",
+"Not_Result": "0",
+"Played": "15"
+}
+],
+"All_ipl_match_data_yearwise_scorecard": [
+{
+"Venue": "Eden Gardens, Kolkata",
+"Points": "Sunrisers Hyderabad 2, Kolkata Knight Riders 0",
+"Player_of_Match": "Billy Stanlake (Sunrisers Hyderabad)",
+"Toss": "Sunrisers Hyderabad won the toss and elected to field",
+"Teams": "Kolkata Knight Riders vs Sunrisers Hyderabad",
+"Win_By": "Sunrisers Hyderabad won by 5 wickets",
+"MatchCode": "654",
+"Year": "2018",
+"Match_Conditions": "20 Overs, Night Match"
+},
+{
+"Venue": "Arun Jaitley Stadium, Delhi",
+"Points": "Kolkata Knight Riders 2, Delhi Daredevils 0",
+"Player_of_Match": "Manoj Tiwary (Kolkata Knight Riders)",
+"Toss": "Delhi Daredevils won the toss and elected to field",
+"Teams": "Delhi Daredevils vs Kolkata Knight Riders",
+"Win_By": "Kolkata Knight Riders won by 17 runs",
+"MatchCode": "211",
+"Year": "2011",
+"Match_Conditions": "20 Overs, Night Match"
+}
+],
+"Auctioneers": [
+{
+"Year": "2010",
+"Auctioneer_Name": "Richard Madley"
+},
+{
+"Year": "2013",
+"Auctioneer_Name": "Richard Madley"
+}
+],
+"Batsman_Dismiss_1st_Ball_Innings": [
+{
+"Batsman_Name": "P C Valthaty",
+"Venue": "Punjab Cricket Association IS Bindra Stadium",
+"Team": "Punjab Kings",
+"Opponent": "Pune Warriors",
+"Match_Date": "12/04/2012",
+"Innings_Number": "2nd",
+"Bowler_Name": "A B Dinda"
+},
+{
+"Batsman_Name": "R V Uthappa",
+"Venue": "Maharashtra Cricket Association Stadium",
+"Team": "Kolkata Knight Riders",
+"Opponent": "Rising Pune Supergiant",
+"Match_Date": "24/04/2016",
+"Innings_Number": "2nd",
+"Bowler_Name": "J A Morkel"
+}
+],
+"Best_Economy_Rates_Innings": [
+{
+"Bowler": "Praveen Kumar  ",
+"Venue": "Bengaluru, Bangalore",
+"Team_Name": "Punjab",
+"Opponent": "Bengaluru",
+"Runs": "8",
+"Date": "02/05/2012",
+"Overs": "4",
+"Wickets": "0",
+"Economy_Rate": "2.00",
+"Maidens": "0"
+},
+{
+"Bowler": "Lasith Malinga  ",
+"Venue": "Hyderabad",
+"Team_Name": "Mumbai",
+"Opponent": "Deccan",
+"Runs": "9",
+"Date": "24/04/2011",
+"Overs": "4",
+"Wickets": "3",
+"Economy_Rate": "2.25",
+"Maidens": "0"
+}
+],
+"Best_Strike_Rate": [
+{
+"Best": "3/26",
+"Player": "M G Johnson",
+"Matches": "54",
+"4_Wickets": "0",
+"Strike_Rate": "20.20",
+"Overs": "205.2",
+"Average": "27.92",
+"Runs": "1703",
+"Team(s)": "MI, KXIP, KKR",
+"Wickets": "61",
+"Economy_Rate": "8.29",
+"Maidens": "2"
+},
+{
+"Best": "5/10",
+"Player": "M M Sharma",
+"Matches": "112",
+"4_Wickets": "4",
+"Strike_Rate": "17.07",
+"Overs": "375.3",
+"Average": "24.67",
+"Runs": "3256",
+"Team(s)": "CSK, KXIP, DC, GTI",
+"Wickets": "132",
+"Economy_Rate": "8.67",
+"Maidens": "0"
+}
+],
+"Bowler_Best_Strike_Rate": [
+{
+"Best": "4/22",
+"Player": "Dwayne James Bravo  ",
+"Matches": "161",
+"4_Wickets": "2",
+"Strike_Rate": "17.04",
+"Overs": "519.5",
+"Average": "23.83",
+"Runs": "4360",
+"Team(s)": "MI, CSK, GL",
+"Wickets": "183",
+"Economy_Rate": "8.39",
+"Maidens": "3"
+},
+{
+"Best": "4/16",
+"Player": "S Gopal  ",
+"Matches": "52",
+"4_Wickets": "1",
+"Strike_Rate": "18.94",
+"Overs": "164.1",
+"Average": "25.90",
+"Runs": "1347",
+"Team(s)": "MI, RR, SRH",
+"Wickets": "52",
+"Economy_Rate": "8.21",
+"Maidens": "1"
+}
+],
+"Bowler_Dismissal_Records": [
+{
+"Bowler": "Harshal Patel  ",
+"Opposing_Teams": "MI, CSK",
+"Wickets": "135",
+"Batsman": "Ambati Rayudu  ",
+"Teams": "RCB, DC, KXIP",
+"Rank": "26",
+"Runs": "4348",
+"Dismissal_Percentage": "50.00",
+"Dismissals": "5",
+"Innings_Faced": "10",
+"Batting_Average": "28.23",
+"Bowling_Average": "23.33"
+},
+{
+"Bowler": "Dwayne James Bravo  ",
+"Opposing_Teams": "DCH, MI",
+"Wickets": "183",
+"Batsman": "Rohit Gurunath Sharma*  ",
+"Teams": "MI, CSK, GL",
+"Rank": "37",
+"Runs": "6628",
+"Dismissal_Percentage": "19.23",
+"Dismissals": "5",
+"Innings_Faced": "26",
+"Batting_Average": "29.72",
+"Bowling_Average": "23.83"
+}
+],
+"CSK_with_All": [
+{
+"Opponent": "1",
+"Ground": "Himachal Pradesh Cricket Association Stadium",
+"Total": "3",
+"No Result": "0",
+"Chennai Super Kings": "2",
+"Against": "Punjab Kings"
+},
+{
+"Opponent": "0",
+"Ground": "Dr DY Patil Sports Academy",
+"Total": "1",
+"No Result": "0",
+"Chennai Super Kings": "1",
+"Against": "Royal Challengers Bengaluru"
+}
+],
+"Cap_Holders": [
+{
+"Purple_Cap_Team": "Sunrisers Hyderabad",
+"Orange_Cap_Holder": "David Warner",
+"Highest_Score": "110",
+"Runs": "641",
+"Purple_Cap_Holder": "Bhuvneshwar Kumar",
+"Year": "2017",
+"Total_Centuries": "1",
+"Wickets": "26",
+"Best_Bowling_Figure": "4/15",
+"Orange_Cap_Team": "Sunrisers Hyderabad"
+},
+{
+"Purple_Cap_Team": "Rajasthan Royals",
+"Orange_Cap_Holder": "Jos Buttler",
+"Highest_Score": "127",
+"Runs": "863",
+"Purple_Cap_Holder": "Yuzvendra Chahal",
+"Year": "2022",
+"Total_Centuries": "1",
+"Wickets": "27",
+"Best_Bowling_Figure": "4/18",
+"Orange_Cap_Team": "Rajasthan Royals"
+}
+],
+"Career_Partnerships": [
+{
+"Partnerships_Runs": "2467",
+"Player": "K M Jadhav*",
+"Number/Unfinished": "125/25",
+"Partnerships_Average": "24.67",
+"Partnerships_Percentage": "48.97",
+"Teams": "DC, KTK, RCB, CSK, SRH",
+"Career_Runs": "1208",
+"Total_Innings": "81",
+"Career_Average": "22.37"
+},
+{
+"Partnerships_Runs": "6719",
+"Player": "S A Yadav*",
+"Number/Unfinished": "253/21",
+"Partnerships_Average": "28.96",
+"Partnerships_Percentage": "53.49",
+"Teams": "MI, KKR",
+"Career_Runs": "3594",
+"Total_Innings": "135",
+"Career_Average": "32.09"
+}
+],
+"Close_Matches_by_Wickets": [
+{
+"Venue": "Wankhede Stadium",
+"Team": "Rajasthan Royals",
+"Match_Result": "Rajasthan Royals won by 3 wickets",
+"Target_Runs": "148",
+"Opponent": "Delhi Capitals",
+"Date": "15/04/2021",
+"Achieved_Score": "7/150"
+},
+{
+"Venue": "Kingsmead",
+"Team": "Royal Challengers Bangalore",
+"Match_Result": "Royal Challengers Bangalore won by 2 wickets",
+"Target_Runs": "130",
+"Opponent": "Chennai Super Kings",
+"Date": "14/05/2009",
+"Achieved_Score": "8/132"
+}
+],
+"Coaches_Overrall": [
+{
+"KKR": "Jacques Kallis",
+"SRH": "Trevor Bayliss",
+"Kochi_Tuskers": "NA",
+"DD/DC": "Ravi Pandey",
+"RCB": "Ray Jennings",
+"Deccan_Chargers": "NA",
+"Pune_Warriors": "NA",
+"PBKS": "David Saker",
+"CSK": "Stephen Fleming",
+"LSG": "NA",
+"RPS": "NA",
+"MI": "Mahela Jayawardene",
+"Year": "2021",
+"RR": "Andrew McDonald",
+"GT": "NA"
+},
+{
+"KKR": "Jacques Kallis",
+"SRH": "Trevor Bayliss",
+"Kochi_Tuskers": "NA",
+"DD/DC": "Ravi Pandey",
+"RCB": "Ray Jennings",
+"Deccan_Chargers": "NA",
+"Pune_Warriors": "NA",
+"PBKS": "David Saker",
+"CSK": "Stephen Fleming",
+"LSG": "NA",
+"RPS": "NA",
+"MI": "Mahela Jayawardene",
+"Year": "2019",
+"RR": "Andrew McDonald",
+"GT": "NA"
+}
+],
+"DCH_with_All": [
+{
+"Opponent": "1",
+"Ground": "Buffalo Park",
+"Total": "1",
+"No Result": "0",
+"Deccan Chargers": "0",
+"Against": "Chennai Super Kings"
+},
+{
+"Opponent": "2",
+"Ground": "Arun Jaitley Stadium",
+"Total": "4",
+"No Result": "0",
+"Deccan Chargers": "2",
+"Against": "Delhi Capitals"
+}
+],
+"DC_with_All": [
+{
+"Opponent": "0",
+"Ground": "Dubai International Cricket Stadium",
+"Total": "1",
+"No Result": "0",
+"Delhi Capitals": "1",
+"Against": "Kolkata Knight Riders"
+},
+{
+"Opponent": "0",
+"Ground": "Narendra Modi Stadium",
+"Total": "1",
+"No Result": "0",
+"Delhi Capitals": "1",
+"Against": "Punjab Kings"
+}
+],
+"End_moment_finish": [
+{
+"Winner": "Sunrisers Hyderabad",
+"Ground": "Hyderabad",
+"Date": "12/04/2018",
+"Margin": "1 Wicket",
+"Opponent": "Mumbai Indians"
+},
+{
+"Winner": "Sunrisers Hyderabad",
+"Ground": "Mumbai",
+"Date": "17/05/2022",
+"Margin": "3 Runs",
+"Opponent": "Mumbai Indians"
+}
+],
+"Fastest_Centuries": [
+{
+"Boundaries": "9",
+"Venue": "Wankhede Stadium",
+"Balls_Faced": "48",
+"Team_Name": "Mumbai Indians",
+"Sixes": "11",
+"Balls_To_Century": "45",
+"Runs_Scored": "114*",
+"Rank": "9",
+"Match_Date": "14/05/2008",
+"Player_Name": "S T Jayasuriya",
+"Opponent_Team": "Chennai Super Kings"
+},
+{
+"Boundaries": "7",
+"Venue": "Narendra Modi Stadium",
+"Balls_Faced": "60",
+"Team_Name": "Gujarat Titans",
+"Sixes": "10",
+"Balls_To_Century": "49",
+"Runs_Scored": "129",
+"Rank": "26",
+"Match_Date": "26/05/2023",
+"Player_Name": "Shubman Gill*",
+"Opponent_Team": "Mumbai Indians"
+}
+],
+"Fastest_Fifties": [
+{
+"Boundaries": "11",
+"Venue": "Sheikh Zayed Stadium",
+"Balls_To_Fifty": "16",
+"Balls_Faced": "32",
+"Team_Name": "Mumbai Indians",
+"Sixes": "4",
+"Runs_Scored": "84",
+"Rank": "10",
+"Match_Date": "08/10/2021",
+"Player_Name": "Ishan Kishan*",
+"Opponent_Team": "Sunrisers Hyderabad"
+},
+{
+"Boundaries": "12",
+"Venue": "Eden Gardens",
+"Balls_To_Fifty": "13",
+"Balls_Faced": "47",
+"Team_Name": "Rajasthan Royals",
+"Sixes": "5",
+"Runs_Scored": "98*",
+"Rank": "1",
+"Match_Date": "11/05/2023",
+"Player_Name": "Y B K Jaiswal*",
+"Opponent_Team": "Kolkata Knight Riders"
+}
+],
+"Fastest_Milestones_Runs": [
+{
+"Innings": "83",
+"Player": "S P Narine*",
+"Teams": "KKR",
+"Rank": "96",
+"Runs": "1003",
+"Match_Date": "07/05/2022",
+"Career_Runs": "1534",
+"Fastest_to_Score": "1000",
+"Career_Average": "17.04",
+"Matches": "177"
+},
+{
+"Innings": "34",
+"Player": "K C Sangakkara",
+"Teams": "KXIP, DCH, SRH",
+"Rank": "16",
+"Runs": "1009",
+"Match_Date": "18/04/2010",
+"Career_Runs": "1687",
+"Fastest_to_Score": "1000",
+"Career_Average": "25.95",
+"Matches": "71"
+}
+],
+"Fastest_Player_50_Wickets": [
+{
+"Player": "Arshdeep Singh* ",
+"Average": "27.00",
+"Rank": "23",
+"Date": "22/04/2023",
+"Teams": "KXIP ",
+"Wickets": "76",
+"Matches": "65"
+},
+{
+"Player": "Imran Tahir ",
+"Average": "20.77",
+"Rank": "5",
+"Date": "15/04/2018",
+"Teams": "DC, RPS, CSK ",
+"Wickets": "82",
+"Matches": "59"
+}
+],
+"First_50_Innings_Count": [
+{
+"Innings": "2",
+"Venue": "M Chinnaswamy Stadium",
+"Team": "Punjab Kings",
+"Opponent": "Royal Challengers Bengaluru",
+"Score": "75",
+"Match_Date": "16/03/2010",
+"Player_Name": "Manvinder Bisla  ",
+"Overall_Fifties": "4",
+"Innings_per_50": "2.00"
+},
+{
+"Innings": "3",
+"Venue": "Green Park",
+"Team": "Mumbai Indians",
+"Opponent": "Gujarat Lions",
+"Score": "70",
+"Match_Date": "21/05/2016",
+"Player_Name": "Nitish Rana*  ",
+"Overall_Fifties": "18",
+"Innings_per_50": "3.00"
+}
+],
+"First_Ball_Wicket": [
+{
+"Innings": "1st",
+"Venue": "Wankhede Stadium",
+"Player": "Jagadish Suchith",
+"Team": "Sunrisers Hyderabad",
+"Versus": "Royal Challengers Bengaluru",
+"Dismissed Batsman": "V Kohli",
+"Date": "08/05/2022"
+},
+{
+"Innings": "1st",
+"Venue": "Narendra Modi Stadium",
+"Player": "Ashok B Dinda",
+"Team": "Kolkata Knight Riders",
+"Versus": "Rajasthan Royals",
+"Dismissed Batsman": "M J Lumb",
+"Date": "20/03/2010"
+}
+],
+"GL_with_All": [
+{
+"Opponent": "0",
+"Ground": "Punjab Cricket Association IS Bindra Stadium",
+"Total": "2",
+"No Result": "0",
+"Gujarat Lions": "2",
+"Against": "Punjab Kings"
+},
+{
+"Opponent": "1",
+"Ground": "Green Park",
+"Total": "1",
+"No Result": "0",
+"Gujarat Lions": "0",
+"Against": "Delhi Capitals"
+}
+],
+"GT_with_All": [
+{
+"Opponent": "0",
+"Ground": "Brabourne Stadium",
+"Total": "1",
+"No Result": "0",
+"Gujarat Titans": "1",
+"Against": "Royal Challengers Bengaluru"
+},
+{
+"Opponent": "0",
+"Ground": "Narendra Modi Stadium",
+"Total": "2",
+"No Result": "0",
+"Gujarat Titans": "2",
+"Against": "Sunrisers Hyderabad"
+}
+],
+"Grounds_Records": [
+{
+"Stadium_Name": "Diamond Oval",
+"City_Name": "Kimberley",
+"Total_Matches": "3",
+"Country_Name": "South Africa"
+},
+{
+"Stadium_Name": "Rajiv Gandhi International Stadium",
+"City_Name": "Hyderabad",
+"Total_Matches": "77",
+"Country_Name": "India"
+}
+],
+"Highest_Catches": [
+{
+"Player": "Krunal Pandya",
+"Catches": "46",
+"Team(s)": "MI, LSG",
+"Most_Catches_in_1_Match": "2",
+"Catches_per_Season": "36",
+"Matches": "127"
+},
+{
+"Player": "Axar R Patel",
+"Catches": "72",
+"Team(s)": "KXIP, DC",
+"Most_Catches_in_1_Match": "3",
+"Catches_per_Season": "48",
+"Matches": "150"
+}
+],
+"Highest_Match_Total_Scores": [
+{
+"Total_Runs_(Both_Teams)": "429",
+"Venue": "Hyderabad",
+"Date": "19/05/2024",
+"Team": "Sunrisers Hyderabad (215/6)",
+"Result": "Sunrisers Hyderabad won by 4 wickets",
+"Opponent": "Punjab Kings (214/5)"
+},
+{
+"Total_Runs_(Both_Teams)": "429",
+"Venue": "Mumbai",
+"Date": "22/04/2022",
+"Team": "Delhi Capitals (207/8)",
+"Result": "Rajasthan Royals won by 15 runs",
+"Opponent": "Rajasthan Royals (222/2)"
+}
+],
+"Highest_Partnerships": [
+{
+"Opposing_Team": "Gujarat Lions",
+"Batsmen_Involved": "Virat Kohli* / A B de Villiers",
+"Partnership_Runs": "229",
+"Stadium_Name": "M Chinnaswamy Stadium",
+"Wicket_Position": "2nd",
+"Match_Date": "14/05/2016",
+"Batting_Team": "Royal Challengers Bengaluru"
+},
+{
+"Opposing_Team": "Royal Challengers Bengaluru",
+"Batsmen_Involved": "Robin Uthappa / Shivam Dube*",
+"Partnership_Runs": "165",
+"Stadium_Name": "Dr DY Patil Sports Academy",
+"Wicket_Position": "3rd",
+"Match_Date": "12/04/2022",
+"Batting_Team": "Chennai Super Kings"
+}
+],
+"Highest_Run_Chase": [
+{
+"Opposing_Team": "Chennai",
+"Team": "Lucknow",
+"Match_Result": "Lucknow by 6 Wickets",
+"Runs_Scored": "211/4",
+"Stadium_Name": "Mumbai",
+"Match_Date": "31/03/2022",
+"Target_Score": "211"
+},
+{
+"Opposing_Team": "Punjab",
+"Team": "Hyderabad",
+"Match_Result": "Hyderabad by 4 Wickets",
+"Runs_Scored": "215/6",
+"Stadium_Name": "Hyderabad",
+"Match_Date": "19/05/2024",
+"Target_Score": "215"
+}
+],
+"Highest_Scores": [
+{
+"Runs_Scored": "272/7",
+"Stadium_Name": "Visakhapatnam",
+"Match_Date": "03/04/2024",
+"Opposing_Team": "Delhi",
+"Match_Result": "Kolkata by 106 Runs",
+"Batting_Team": "Kolkata"
+},
+{
+"Runs_Scored": "235/1",
+"Stadium_Name": "Mumbai",
+"Match_Date": "10/05/2015",
+"Opposing_Team": "Mumbai",
+"Match_Result": "Bengaluru by 39 Runs",
+"Batting_Team": "Bengaluru"
+}
+],
+"Highest_Scores_Innings": [
+{
+"Fours": "15",
+"Batsman": "Murali Vijay",
+"Team": "Chennai",
+"Balls": "58",
+"Sixes": "4",
+"Opponent": "Delhi",
+"Runs": "113",
+"Ground": "Chennai",
+"Date": "25/05/2012",
+"Strike_Rate": "194.83"
+},
+{
+"Fours": "11",
+"Batsman": "Shaun Marsh",
+"Team": "Punjab",
+"Balls": "69",
+"Sixes": "7",
+"Opponent": "Rajasthan",
+"Runs": "115",
+"Ground": "Mohali, Chandigarh",
+"Date": "28/05/2008",
+"Strike_Rate": "166.67"
+}
+],
+"Highest_Scores_Teamwise_Overall": [
+{
+"Venue": "Hyderabad",
+"Score": "207/4",
+"Scorecard": "05/04/2017",
+"Versus": "Bengaluru",
+"Team": "Hyderabad",
+"Result": "Hyderabad by 35 Runs"
+},
+{
+"Venue": "Hyderabad",
+"Score": "205/5",
+"Scorecard": "14/05/2014",
+"Versus": "Punjab",
+"Team": "Hyderabad",
+"Result": "Hyderabad by 6 Wickets"
+}
+],
+"Highest_Strike_Rates_All_Time": [
+{
+"Fifties": "2",
+"Player": "J D Ryder",
+"Not_Out": "1",
+"Highest_Score": "86",
+"Runs": "256",
+"Centuries": "0",
+"Matches": "11",
+"Innings": "11",
+"Fours": "23",
+"Sixes": "8",
+"Average": "25.60",
+"Teams": "Pune Warriors",
+"Year": "2012",
+"Strike_Rate": "120.75"
+},
+{
+"Fifties": "0",
+"Player": "A D Mathews",
+"Not_Out": "3",
+"Highest_Score": "28",
+"Runs": "144",
+"Centuries": "0",
+"Matches": "11",
+"Innings": "10",
+"Fours": "12",
+"Sixes": "6",
+"Average": "20.57",
+"Teams": "Delhi",
+"Year": "2015",
+"Strike_Rate": "138.46"
+}
+],
+"Highest_Successful_Run_Chases": [
+{
+"Venue": "Mumbai",
+"Team": "Mumbai",
+"Result": "Mumbai by 7 Wickets",
+"Target": "179",
+"Opponent": "Hyderabad",
+"Score": "184/3",
+"Date": "13/05/2013"
+},
+{
+"Venue": "Kolkata",
+"Team": "Rajasthan",
+"Result": "Rajasthan by 2 Wickets",
+"Target": "224",
+"Opponent": "Kolkata",
+"Score": "224/8",
+"Date": "16/04/2024"
+}
+],
+"IPL_Bowlers_Data_2008_2024": [
+{
+"Player": "K  Upadhyay",
+"Best_Bowling": "0",
+"Runs": "0",
+"Wickets": "0",
+"Matches": "1",
+"Innings": "1",
+"Team": "Pune Warriors",
+"Four_Wickets": "",
+"Economy": "11*",
+"Average": "11",
+"Balls": "1",
+"Five_Wickets": "0",
+"Year": "2012",
+"Strike_Rate": "137.50"
+},
+{
+"Player": "Mandeep Singh",
+"Best_Bowling": "1",
+"Runs": "2",
+"Wickets": "0",
+"Matches": "16",
+"Innings": "16",
+"Team": "Punjab Kings",
+"Four_Wickets": "27.00",
+"Economy": "75",
+"Average": "432",
+"Balls": "0",
+"Five_Wickets": "5",
+"Year": "2012",
+"Strike_Rate": "126.32"
+}
+],
+"IPL_Captains_Records": [
+{
+"Toss_Win_Percentage": "20 (45.45%)",
+"Player": "Dinesh Karthik  ",
+"Matches_Won": "22 (50.00%)",
+"Matches_No_Result": "0 (0.00%)",
+"Teams_Captained_List": "DC, KXIP, MI RCB, GL, KKR",
+"Matches_Lost": "22 (50.00%)",
+"Matches": "44"
+},
+{
+"Toss_Win_Percentage": "1 (100.00%)",
+"Player": "Dwayne James Bravo  ",
+"Matches_Won": "0 (0.00%)",
+"Matches_No_Result": "0 (0.00%)",
+"Teams_Captained_List": "MI CSK, GL",
+"Matches_Lost": "1 (100.00%)",
+"Matches": "1"
+}
+],
+"IPL_Hat_Tricks": [
+{
+"Bowler": "Pravin Tambe  ",
+"Match_Date": "05/05/2014",
+"Dismissed_Batsmen": "Manish Pandey\nYusuf Pathan\nRyan ten Doeschate",
+"Opponent_Team": "Kolkata Knight Riders",
+"Match_Venue": "Ahmedabad",
+"Bowler_Team": "Rajasthan Royals"
+},
+{
+"Bowler": "Axar Patel  ",
+"Match_Date": "01/05/2016",
+"Dismissed_Batsmen": "Dwayne James Bravo\nRavindra Jadeja\nDinesh Karthik",
+"Opponent_Team": "Gujarat Lions",
+"Match_Venue": "Khandheri, Rajkot",
+"Bowler_Team": "Punjab Kings"
+}
+],
+"IPL_Players_Overall_Data_2008_2024": [
+{
+"High_Score": "53",
+"Player": "Yuvraj Singh",
+"Fifties": "1",
+"Not_Out": "0",
+"Runs": "98",
+"Matches": "4",
+"Innings": "4",
+"Stumpings": "0",
+"Team": "Mumbai Indians",
+"Average": "24.50",
+"Ducks": "0",
+"Hundreds": "0",
+"Team_Runs_Percentage": "3.68%",
+"Year": "2019",
+"Catches": "0",
+"Strike_Rate": "130.67"
+},
+{
+"High_Score": "19",
+"Player": "A R Patel",
+"Fifties": "0",
+"Not_Out": "2",
+"Runs": "80",
+"Matches": "9",
+"Innings": "8",
+"Stumpings": "0",
+"Team": "Punjab Kings",
+"Average": "13.33",
+"Ducks": "0",
+"Hundreds": "0",
+"Team_Runs_Percentage": "3.62%",
+"Year": "2018",
+"Catches": "2",
+"Strike_Rate": "115.94"
+}
+],
+"IPL_Points_Table_2008_2024": [
+{
+"Matches_Tied": "0",
+"Matches_Played": "16",
+"Team": "Chennai Super Kings",
+"Final_Position": "Fourth",
+"Matches_Won": "8",
+"Season": "2012",
+"Runs_Scored": "2232/293.3",
+"Total_Points": "17",
+"Runs_Conceded": "2144/285.4",
+"No_Result": "1",
+"Matches_Lost": "7",
+"Net_Run_Rate": "0.100"
+},
+{
+"Matches_Tied": "0",
+"Matches_Played": "14",
+"Team": "Kolkata Knight Riders",
+"Final_Position": "First",
+"Matches_Won": "9",
+"Season": "2024",
+"Runs_Scored": "2389/225.0",
+"Total_Points": "20",
+"Runs_Conceded": "2135/232.2",
+"No_Result": "2",
+"Matches_Lost": "3",
+"Net_Run_Rate": "1.428"
+}
+],
+"IPL_Team_Captains_Overall_Records": [
+{
+"Lost": "8 (80.00%)",
+"Captain_Name": "A J Finch",
+"Won": "2 (20.00%)",
+"Team": "Rising Pune Supergiants",
+"Toss_Wins_Percentage": "5 (50.00%)",
+"No_Result": "0 (0.00%)",
+"Matches": "10"
+},
+{
+"Lost": "18 (43.90%)",
+"Captain_Name": "S S Iyer",
+"Won": "23 (56.10%)",
+"Team": "Delhi Capitals",
+"Toss_Wins_Percentage": "24 (58.54%)",
+"No_Result": "0 (0.00%)",
+"Matches": "41"
+}
+],
+"Innings_Take_to_1st_100": [
+{
+"Innings": "4",
+"Player": "Harry C Brook",
+"Innings_per_100": "4.00",
+"Team": "Sunrisers Hyderabad",
+"Opponent": "Kolkata Knight Riders",
+"Score": "100*",
+"Ground": "Eden Gardens",
+"Match": "14/04/2023",
+"Centuries": "1"
+},
+{
+"Innings": "5",
+"Player": "Lendol Simmons",
+"Innings_per_100": "5.00",
+"Team": "Mumbai Indians",
+"Opponent": "Punjab Kings",
+"Score": "100*",
+"Ground": "Punjab Cricket Association IS Bindra Stadium",
+"Match": "21/05/2014",
+"Centuries": "1"
+}
+],
+"KKR_with_All": [
+{
+"Opponent": "0",
+"Ground": "Maharashtra Cricket Association Stadium",
+"Total": "2",
+"No Result": "0",
+"Kolkata Knight Riders": "2",
+"Against": "Rising Pune Supergiant"
+},
+{
+"Opponent": "1",
+"Ground": "Newlands",
+"Total": "1",
+"No Result": "0",
+"Kolkata Knight Riders": "0",
+"Against": "Deccan Chargers"
+}
+],
+"KTK_with_All": [
+{
+"Opponent": "1",
+"Ground": "MA Chidambaram Stadium",
+"Total": "1",
+"No Result": "0",
+"Kochi Tuskers Kerala": "0",
+"Against": "Chennai Super Kings"
+},
+{
+"Opponent": "1",
+"Ground": "Dr DY Patil Sports Academy",
+"Total": "1",
+"No Result": "0",
+"Kochi Tuskers Kerala": "0",
+"Against": "Pune Warriors"
+}
+],
+"LSG_with_All": [
+{
+"Opponent": "0",
+"Ground": "Dr DY Patil Sports Academy",
+"Total": "1",
+"No Result": "0",
+"Lucknow Super Giants": "1",
+"Against": "Sunrisers Hyderabad"
+},
+{
+"Opponent": "1",
+"Ground": "BRSABV Ekana Cricket Stadium",
+"Total": "2",
+"No Result": "0",
+"Lucknow Super Giants": "1",
+"Against": "Delhi Capitals"
+}
+],
+"Lowest_Averages": [
+{
+"Strike Rate": "16.29",
+"Player": "Andrew Tye  ",
+"Matches": "30",
+"4 Wickets": "4",
+"Best": "5/17",
+"Average": "23.31",
+"Runs": "979",
+"Economy Rate": "8.59",
+"Team(s)": "GL, KXIP, RR, LSG",
+"Wickets": "42",
+"Overs": "114.0",
+"Maidens": "0"
+},
+{
+"Strike Rate": "19.19",
+"Player": "Rashid Khan  ",
+"Matches": "121",
+"4 Wickets": "2",
+"Best": "4/24",
+"Average": "21.83",
+"Runs": "3252",
+"Economy Rate": "6.82",
+"Team(s)": "SRH, GTI",
+"Wickets": "149",
+"Overs": "476.3",
+"Maidens": "4"
+}
+],
+"Lowest_Scores_IPL": [
+{
+"Venue": "Abu Dhabi",
+"Score": "84",
+"Date": "21/04/2014",
+"Team": "Delhi",
+"Versus": "Chennai",
+"Result": "Delhi by 93 Runs"
+},
+{
+"Venue": "Mumbai",
+"Score": "79",
+"Date": "05/05/2013",
+"Team": "Chennai",
+"Versus": "Mumbai",
+"Result": "Chennai by 60 Runs"
+}
+],
+"Lowest_Scores_Teamwise": [
+{
+"Venue": "Mohali, Chandigarh",
+"Score": "115",
+"Date": "12/04/2012",
+"Team": "Pune Warriors",
+"Result": "Pune Warriors by 7 Wickets",
+"Opponent": "Punjab"
+},
+{
+"Venue": "Delhi",
+"Score": "163",
+"Date": "20/05/2018",
+"Team": "Mumbai",
+"Result": "Mumbai by 11 Runs",
+"Opponent": "Delhi"
+}
+],
+"MI_with_All": [
+{
+"Opponent": "1",
+"Ground": "Wankhede Stadium",
+"Total": "2",
+"No Result": "0",
+"Mumbai Indians": "1",
+"Against": "Gujarat Lions"
+},
+{
+"Opponent": "0",
+"Ground": "MA Chidambaram Stadium",
+"Total": "1",
+"No Result": "0",
+"Mumbai Indians": "1",
+"Against": "Sunrisers Hyderabad"
+}
+],
+"Most_4_Wickets_Innings": [
+{
+"Matches": "41",
+"4_Wickets_Matches": "2",
+"Player": "Mitchell Starc  ",
+"Strike_Rate": "16.29",
+"Economy": "8.21",
+"Average": "22.29",
+"Teams": "RCB, KKR",
+"Runs": "1137",
+"Best_Figures": "4/15",
+"Overs": "138.3",
+"Wickets": "51",
+"Maidens": "1"
+},
+{
+"Matches": "58",
+"4_Wickets_Matches": "1",
+"Player": "Patrick James Cummins  ",
+"Strike_Rate": "20.94",
+"Economy": "8.75",
+"Average": "30.52",
+"Teams": "KKR, DC, SRH",
+"Runs": "1923",
+"Best_Figures": "4/34",
+"Overs": "219.5",
+"Wickets": "63",
+"Maidens": "3"
+}
+],
+"Most_Catch_in_an_Innings": [
+{
+"Player": "Rinku Singh",
+"Ground": "Mumbai",
+"Catches": "4",
+"Team": "Kolkata",
+"Versus": "Gujarat Titans",
+"Date": "23/04/2022"
+},
+{
+"Player": "David Miller",
+"Ground": "Mumbai",
+"Catches": "4",
+"Team": "Punjab",
+"Versus": "Mumbai",
+"Date": "10/04/2019"
+}
+],
+"Most_Centuries": [
+{
+"Innings": "88",
+"Player": "M P Stoinis*",
+"Not_Out": "22",
+"Teams": "KXIP, RCB, DC, LSG",
+"Highest_Score": "124*",
+"Runs": "1866",
+"Half_Centuries": "9",
+"Rank ": "43",
+"Fifty_Plus": "10",
+"Average": "28.27",
+"Hundreds": "1",
+"Matches": "96"
+},
+{
+"Innings": "121",
+"Player": "M A Agarwal*",
+"Not_Out": "4",
+"Teams": "RCB, DC, RPS, KXIP, SRH",
+"Highest_Score": "106",
+"Runs": "2661",
+"Half_Centuries": "13",
+"Rank ": "37",
+"Fifty_Plus": "14",
+"Average": "22.74",
+"Hundreds": "1",
+"Matches": "127"
+}
+],
+"Most_Ducks_In_Career": [
+{
+"Innings": "85",
+"Player": "M K Tiwary",
+"Matches": "98",
+"Not_Out": "26",
+"Strike_Rate": "116.98",
+"Teams": "DC, KKR, RPS, KXIP",
+"Highest_Score": "75*",
+"Runs": "1695",
+"Rank": "38",
+"Ducks": "8",
+"Average": "28.73",
+"Centuries": "0",
+"Fifties": "7"
+},
+{
+"Innings": "52",
+"Player": "U T Yadav",
+"Matches": "148",
+"Not_Out": "31",
+"Strike_Rate": "103.48",
+"Teams": "DC, KKR, RCB, GTI",
+"Highest_Score": "24*",
+"Runs": "208",
+"Rank": "31",
+"Ducks": "8",
+"Average": "9.90",
+"Centuries": "0",
+"Fifties": "0"
+}
+],
+"Most_Economical": [
+{
+"Best": "3/16",
+"Player": "Washington Sundar  ",
+"Matches": "60",
+"4_Wickets": "0",
+"Strike_Rate": "28.49",
+"Overs": "175.4",
+"Average": "35.81",
+"Runs": "1325",
+"Economy_Rate": "7.54",
+"Wickets": "37",
+"Team(s)": "RPS, RCB, SUN",
+"Maidens": "1"
+},
+{
+"Best": "3/20",
+"Player": "Roelof van der Merwe  ",
+"Matches": "21",
+"4_Wickets": "0",
+"Strike_Rate": "21.10",
+"Overs": "73.5",
+"Average": "23.71",
+"Runs": "498",
+"Economy_Rate": "6.74",
+"Wickets": "21",
+"Team(s)": "RCB, DC",
+"Maidens": "1"
+}
+],
+"Most_Fifties": [
+{
+"Innings": "77",
+"Player": "J P Duminy",
+"Not_Out": "26",
+"Teams": "MI, DCH, DC",
+"Rank": "37",
+"Runs": "2029",
+"Half_Centuries": "14",
+"Fifty_Plus": "14",
+"Highest_Score": "78*",
+"Average": "39.78",
+"Centuries": "0",
+"Matches": "83"
+},
+{
+"Innings": "123",
+"Player": "K L Rahul*",
+"Not_Out": "20",
+"Teams": "RCB, SRH, KXIP, LSG",
+"Rank": "8",
+"Runs": "4683",
+"Half_Centuries": "37",
+"Fifty_Plus": "41",
+"Highest_Score": "132*",
+"Average": "45.47",
+"Centuries": "4",
+"Matches": "132"
+}
+],
+"Most_Runs_2008_2024": [
+{
+"Fifties": "0",
+"Player": "B B McCullum",
+"Not_Out": "0",
+"Highest_Score": "43",
+"Runs": "127",
+"Centuries": "0",
+"Matches": "6",
+"Innings": "6",
+"Fours": "16",
+"Sixes": "6",
+"Average": "21.17",
+"Teams": "Bengaluru",
+"Most_Runs_in_Year": "2018",
+"Strike_Rate": "144.32"
+},
+{
+"Fifties": "4",
+"Player": "C H Gayle",
+"Not_Out": "4",
+"Highest_Score": "175*",
+"Runs": "708",
+"Centuries": "1",
+"Matches": "16",
+"Innings": "16",
+"Fours": "57",
+"Sixes": "51",
+"Average": "59.00",
+"Teams": "Bengaluru",
+"Most_Runs_in_Year": "2016",
+"Strike_Rate": "156.29"
+}
+],
+"Most_Runs_Conceded": [
+{
+"Venue": "Hyderabad",
+"Player": "Sandeep Sharma  ",
+"Team": "Punjab",
+"Opponent": "Hyderabad",
+"Runs": "65",
+"Match_Date": "14/05/2014",
+"Economy Rate": "16.25",
+"Overs": "4",
+"Wickets": "1"
+},
+{
+"Venue": "Visakhapatnam",
+"Player": "Anrich Nortje  ",
+"Team": "Delhi",
+"Opponent": "Kolkata",
+"Runs": "59",
+"Match_Date": "03/04/2024",
+"Economy Rate": "14.75",
+"Overs": "4",
+"Wickets": "3"
+}
+],
+"Most_Runs_From_Boundaries_Per_Innings": [
+{
+"Fours": "16",
+"Venue": "Mumbai",
+"Player": "Yashasvi Jaiswal",
+"Boundary_Runs": "112",
+"Team": "Rajasthan",
+"Versus": "Mumbai",
+"Sixes": "8",
+"Balls": "62",
+"Runs": "124",
+"Date": "30/04/2023",
+"Strike_Rate": "200.00"
+},
+{
+"Fours": "8",
+"Venue": "Dharamsala",
+"Player": "Adam Gilchrist",
+"Boundary_Runs": "86",
+"Team": "Punjab",
+"Versus": "Bengaluru",
+"Sixes": "9",
+"Balls": "55",
+"Runs": "106",
+"Date": "17/05/2011",
+"Strike_Rate": "192.73"
+}
+],
+"Most_Runs_Overall": [
+{
+"Innings": "100",
+"Player": "Shubman Gill",
+"Matches": "103",
+"Not_Out": "15",
+"Strike_Rate": "135.70",
+"Fours": "310",
+"Sixes": "95",
+"Teams": "KKR, GTI",
+"Highest_Score": "129",
+"Runs": "3216",
+"Average": "37.84",
+"Centuries": "4",
+"Fifties": "20"
+},
+{
+"Innings": "184",
+"Player": "R A Jadeja",
+"Matches": "240",
+"Not_Out": "76",
+"Strike_Rate": "129.78",
+"Fours": "215",
+"Sixes": "107",
+"Teams": "RRO, KTK, CSK, GUJ",
+"Highest_Score": "62*",
+"Runs": "2959",
+"Average": "27.40",
+"Centuries": "0",
+"Fifties": "3"
+}
+],
+"Most_Sixes_2008_2024": [
+{
+"Fifties": "0",
+"Player": "V Kohli",
+"Not_Out": "1",
+"Season": "2008",
+"Highest_Score": "38",
+"Runs": "165",
+"Centuries": "0",
+"Matches": "13",
+"Innings": "12",
+"Fours": "18",
+"Sixes": "4",
+"Average": "15.00",
+"Teams": "Bengaluru",
+"Strike_Rate": "105.10"
+},
+{
+"Fifties": "4",
+"Player": "R D Gaikwad",
+"Not_Out": "3",
+"Season": "2024",
+"Highest_Score": "108*",
+"Runs": "583",
+"Centuries": "1",
+"Matches": "14",
+"Innings": "14",
+"Fours": "58",
+"Sixes": "18",
+"Average": "53.00",
+"Teams": "Chennai",
+"Strike_Rate": "141.16"
+}
+],
+"Most_Sixes_All_Times": [
+{
+"Innings": "126",
+"Player": "Yuvraj Singh  ",
+"Matches": "132",
+"Not_Out": "15",
+"Strike_Rate": "129.72",
+"Fours": "217",
+"Sixes": "149",
+"Teams": "KXIP, PWI, RCB, DC, SRH, MI",
+"Highest_Score": "83",
+"Runs": "2750",
+"Average": "24.77",
+"Centuries": "0",
+"Fifties": "13"
+},
+{
+"Innings": "171",
+"Player": "Ajinkya Rahane  ",
+"Matches": "185",
+"Not_Out": "17",
+"Strike_Rate": "123.42",
+"Fours": "478",
+"Sixes": "103",
+"Teams": "MI, RR, RPS, DC, KKR, CSK",
+"Highest_Score": "105*",
+"Runs": "4642",
+"Average": "30.14",
+"Centuries": "2",
+"Fifties": "30"
+}
+],
+"Most_Wickets_1st_50_Matches": [
+{
+"First_50_Wickets": "50",
+"Player": "46",
+"Strike_Rate": "21.05",
+"First_50_4w": "1",
+"First_50_Strike_Rate": "20.56",
+"First_50_Average": "28.74",
+"Career": "-2017",
+"Average": "30.34",
+"Teams": "SRH, RCB",
+"Player_Name": "Mohammed Siraj*  ",
+"4w": "2",
+"Wickets": "93",
+"Matches": "93"
+},
+{
+"First_50_Wickets": "53",
+"Player": "31",
+"Strike_Rate": "21.57",
+"First_50_4w": "0",
+"First_50_Strike_Rate": "21.09",
+"First_50_Average": "27.25",
+"Career": "2008-2017",
+"Average": "27.27",
+"Teams": "RCB, MI, DC",
+"Player_Name": "Zaheer Khan  ",
+"4w": "1",
+"Wickets": "102",
+"Matches": "100"
+}
+],
+"Most_Wickets_Consecutive_Matches": [
+{
+"Player": "19",
+"Consecutive_Average": "18.33",
+"Career": "-2015",
+"Consecutive_4w": "1",
+"4w": "1",
+"Consecutive_StrikeRate": "13.82",
+"Wickets": "121",
+"Matches": "104",
+"Average": "26.69",
+"Consecutive_Matches": "32-51",
+"Teams": "SRH, KKR, DC, MI RR",
+"Player_Name": "Trent Alexander Boult  ",
+"Consecutive_Wickets": "33",
+"Strike_Rate": "19.31"
+},
+{
+"Player": "69",
+"Consecutive_Average": "20.08",
+"Career": "2009-2012",
+"Consecutive_4w": "1",
+"4w": "1",
+"Consecutive_StrikeRate": "16.12",
+"Wickets": "28",
+"Matches": "23",
+"Average": "22.14",
+"Consecutive_Matches": "1-20",
+"Teams": "RR",
+"Player_Name": "A Singh  ",
+"Consecutive_Wickets": "26",
+"Strike_Rate": "16.89"
+}
+],
+"Most_Wickets_Innings": [
+{
+"Bowler": "Alzarri Joseph  ",
+"Opponent_Team": "Hyderabad",
+"Bowler_Team": "Mumbai",
+"Match_Venue": "Hyderabad",
+"Runs": "12",
+"Match_Date": "06/04/2019",
+"Economy_Rate": "3.27",
+"Wickets": "6",
+"Overs": "3.4",
+"Maidens": "1"
+},
+{
+"Bowler": "Anil Kumble  ",
+"Opponent_Team": "Rajasthan",
+"Bowler_Team": "Bengaluru",
+"Match_Venue": "Cape Town",
+"Runs": "5",
+"Match_Date": "18/04/2009",
+"Economy_Rate": "1.58",
+"Wickets": "5",
+"Overs": "3.1",
+"Maidens": "1"
+}
+],
+"Most_Wickets_in_IPL": [
+{
+"Maidens": "1",
+"Player": "Imran Tahir  ",
+"Overs": "219.2",
+"Best_Bowling": "4/12",
+"Bowling_Average": "20.77",
+"Stike_Rate": "16.05",
+"Teams": "DC, RPS, CSK",
+"Runs": "1703",
+"4w": "3",
+"Wickets": "82",
+"Economy_Rate": "7.76",
+"Matches": "59"
+},
+{
+"Maidens": "1",
+"Player": "Karn Sharma  ",
+"Overs": "249.1",
+"Best_Bowling": "4/16",
+"Bowling_Average": "27.46",
+"Stike_Rate": "19.67",
+"Teams": "RCB, SRH, MI, CSK",
+"Runs": "2087",
+"4w": "2",
+"Wickets": "76",
+"Economy_Rate": "8.38",
+"Matches": "84"
+}
+],
+"One_sided_finish": [
+{
+"Winner": "Mumbai Indians",
+"Ground": "Jaipur",
+"Date": "20/05/2012",
+"Margin": "10 Wickets",
+"Opponent": "Rajasthan Royals"
+},
+{
+"Winner": "Royal Challengers Bangalore",
+"Ground": "Delhi",
+"Date": "26/04/2015",
+"Margin": "10 Wickets",
+"Opponent": "Delhi Capitals"
+}
+],
+"Openers_50_And_Duck": [
+{
+"Venue": "M Chinnaswamy Stadium",
+"Date": "17/04/2016",
+"Team": "Royal Challengers Bengaluru",
+"Player_Pair": "Chris Gayle (0)\nVirat Kohli* (79)",
+"Opponent": "Delhi Capitals"
+},
+{
+"Venue": "M Chinnaswamy Stadium",
+"Date": "12/04/2011",
+"Team": "Royal Challengers Bengaluru",
+"Player_Pair": "Mayank Agarwal* (0)\nTilakaratne Dilshan (59*)",
+"Opponent": "Mumbai Indians"
+}
+],
+"Opening_Pairs_50_Plus_Partnerships": [
+{
+"Partnership_Runs": "96",
+"Venue": "Bengaluru, Bangalore",
+"Date": "10/04/2023",
+"Team": "Bengaluru",
+"Versus": "Lucknow",
+"Player_Pair": "V Kohli (61)\nF du Plessis (79*)"
+},
+{
+"Partnership_Runs": "80",
+"Venue": "Pune",
+"Date": "11/05/2012",
+"Team": "Bengaluru",
+"Versus": "Pune Warriors",
+"Player_Pair": "C H Gayle (57)\nT M Dilshan (53)"
+}
+],
+"Overall_Match_Results_CSK": [
+{
+"Venue": "Maharashtra Cricket Association Stadium (Pune)",
+"Result": "Chennai Super Kings won by 37 runs",
+"Versus": "Pune Warriors",
+"Season": "2013",
+"Team": "Chennai Super Kings",
+"Date": "30/04/2013",
+"Match": "42nd"
+},
+{
+"Venue": "Dubai International Cricket Stadium (Dubai)",
+"Result": "Chennai Super Kings won by 7 runs",
+"Versus": "Rajasthan Royals",
+"Season": "2014",
+"Team": "Chennai Super Kings",
+"Date": "23/04/2014",
+"Match": "10th"
+}
+],
+"Overall_Match_Results_DC": [
+{
+"Venue": "Wankhede Stadium (Mumbai)",
+"Result": "Royal Challengers Bangalore won by 16 runs",
+"Versus": "Royal Challengers Bengaluru",
+"Season": "2022",
+"Team": "Delhi Capitals",
+"Date": "16/04/2022",
+"Match": "27th"
+},
+{
+"Venue": "Sharjah Cricket Stadium (Sharjah)",
+"Result": "Delhi Daredevils won by 6 wickets",
+"Versus": "Mumbai Indians",
+"Season": "2014",
+"Team": "Delhi Capitals",
+"Date": "27/04/2014",
+"Match": "16th"
+}
+],
+"Overall_Match_Results_DCH": [
+{
+"Venue": "Barabati Stadium (Cuttack)",
+"Result": "Deccan Chargers won by 10 runs",
+"Versus": "Delhi Capitals",
+"Season": "2010",
+"Team": "Deccan Chargers",
+"Date": "21/03/2010",
+"Match": "15th"
+},
+{
+"Venue": "Rajiv Gandhi International Stadium (Hyderabad)",
+"Result": "Mumbai Indians won by 25 runs",
+"Versus": "Mumbai Indians",
+"Season": "2008",
+"Team": "Deccan Chargers",
+"Date": "18/05/2008",
+"Match": "42nd"
+}
+],
+"Overall_Match_Results_GL": [
+{
+"Venue": "Green Park (Kanpur)",
+"Result": "Sunrisers Hyderabad won by 8 wickets",
+"Versus": "Sunrisers Hyderabad",
+"Season": "2017",
+"Team": "Gujarat Lions",
+"Date": "13/05/2017",
+"Match": "53rd"
+},
+{
+"Venue": "Saurashtra Cricket Association Stadium (Khandheri, Rajkot)",
+"Result": "Delhi Daredevils won by 8 wickets",
+"Versus": "Delhi Capitals",
+"Season": "2016",
+"Team": "Gujarat Lions",
+"Date": "03/05/2016",
+"Match": "31st"
+}
+],
+"Overall_Match_Results_GT": [
+{
+"Venue": "Eden Gardens (Kolkata)",
+"Result": "Gujarat Titans won by 7 wickets",
+"Versus": "Kolkata Knight Riders",
+"Season": "2023",
+"Team": "Gujarat Titans",
+"Date": "29/04/2023",
+"Match": "39th"
+},
+{
+"Venue": "MA Chidambaram Stadium (Chennai)",
+"Result": "Chennai Super Kings won by 15 runs",
+"Versus": "Chennai Super Kings",
+"Season": "2023",
+"Team": "Gujarat Titans",
+"Date": "23/05/2023",
+"Match": "1st Qual. Final"
+}
+],
+"Overall_Match_Results_KKR": [
+{
+"Venue": "Eden Gardens (Kolkata)",
+"Result": "Kolkata Knight Riders won by 18 runs",
+"Versus": "Mumbai Indians",
+"Season": "2024",
+"Team": "Kolkata Knight Riders",
+"Date": "11/05/2024",
+"Match": "60th"
+},
+{
+"Venue": "MA Chidambaram Stadium (Chennai)",
+"Result": "Kolkata Knight Riders won by 8 wickets",
+"Versus": "Sunrisers Hyderabad",
+"Season": "2024",
+"Team": "Kolkata Knight Riders",
+"Date": "26/05/2024",
+"Match": "Final"
+}
+],
+"Overall_Match_Results_KTK": [
+{
+"Venue": "Eden Gardens (Kolkata)",
+"Result": "Kochi Tuskers Kerala won by 6 runs",
+"Versus": "Kolkata Knight Riders",
+"Season": "2011",
+"Team": "Kochi Tuskers Kerala",
+"Date": "20/04/2011",
+"Match": "22nd"
+},
+{
+"Venue": "Nehru Stadium (Kochi) (Kochi)",
+"Result": "Delhi Daredevils won by 38 runs",
+"Versus": "Delhi Capitals",
+"Season": "2011",
+"Team": "Kochi Tuskers Kerala",
+"Date": "30/04/2011",
+"Match": "36th"
+}
+],
+"Overall_Match_Results_LSG": [
+{
+"Venue": "MA Chidambaram Stadium (Chennai)",
+"Result": "Lucknow Super Giants won by 6 wickets",
+"Versus": "Chennai Super Kings",
+"Season": "2024",
+"Team": "Lucknow Super Giants",
+"Date": "23/04/2024",
+"Match": "39th"
+},
+{
+"Venue": "BRSABV Ekana Cricket Stadium (Lucknow)",
+"Result": "No result",
+"Versus": "Chennai Super Kings",
+"Season": "2023",
+"Team": "Lucknow Super Giants",
+"Date": "03/05/2023",
+"Match": "45th"
+}
+],
+"Overall_Match_Results_MI": [
+{
+"Venue": "Rajiv Gandhi International Stadium (Hyderabad)",
+"Result": "Mumbai Indians won by 7 wickets",
+"Versus": "Sunrisers Hyderabad",
+"Season": "2014",
+"Team": "Mumbai Indians",
+"Date": "12/05/2014",
+"Match": "36th"
+},
+{
+"Venue": "M Chinnaswamy Stadium (Bengaluru, Bangalore)",
+"Result": "Mumbai Indians won by 6 wickets",
+"Versus": "Kolkata Knight Riders",
+"Season": "2017",
+"Team": "Mumbai Indians",
+"Date": "19/05/2017",
+"Match": "2nd Qual. Final"
+}
+],
+"Overall_Match_Results_PK": [
+{
+"Venue": "M Chinnaswamy Stadium (Bengaluru, Bangalore)",
+"Result": "Kings XI Punjab won by 6 wickets",
+"Versus": "Royal Challengers Bengaluru",
+"Season": "2008",
+"Team": "Punjab Kings",
+"Date": "05/05/2008",
+"Match": "25th"
+},
+{
+"Venue": "Rajiv Gandhi International Stadium (Hyderabad)",
+"Result": "Kings XI Punjab won by 25 runs",
+"Versus": "Deccan Chargers",
+"Season": "2012",
+"Team": "Punjab Kings",
+"Date": "08/05/2012",
+"Match": "53rd"
+}
+],
+"Overall_Match_Results_PWI": [
+{
+"Venue": "Dr DY Patil Sports Academy (Mumbai)",
+"Result": "Pune Warriors won by 7 wickets",
+"Versus": "Punjab Kings",
+"Season": "2011",
+"Team": "Pune Warriors",
+"Date": "10/04/2011",
+"Match": "5th"
+},
+{
+"Venue": "Maharashtra Cricket Association Stadium (Pune)",
+"Result": "Kolkata Knight Riders won by 46 runs",
+"Versus": "Kolkata Knight Riders",
+"Season": "2013",
+"Team": "Pune Warriors",
+"Date": "09/05/2013",
+"Match": "56th"
+}
+],
+"Overall_Match_Results_RCB": [
+{
+"Venue": "Arun Jaitley Stadium (Delhi)",
+"Result": "Delhi Capitals won by 7 wickets",
+"Versus": "Delhi Capitals",
+"Season": "2023",
+"Team": "Royal Challengers Bengaluru",
+"Date": "06/05/2023",
+"Match": "50th"
+},
+{
+"Venue": "Sharjah Cricket Stadium (Sharjah)",
+"Result": "Kings XI Punjab won by 8 wickets",
+"Versus": "Punjab Kings",
+"Season": "2020",
+"Team": "Royal Challengers Bengaluru",
+"Date": "15/10/2020",
+"Match": "31st"
+}
+],
+"Overall_Match_Results_RPS": [
+{
+"Venue": "Maharashtra Cricket Association Stadium (Pune)",
+"Result": "Kolkata Knight Riders won by 7 wickets",
+"Versus": "Kolkata Knight Riders",
+"Season": "2017",
+"Team": "Rising Pune Supergiant",
+"Date": "26/04/2017",
+"Match": "30th"
+},
+{
+"Venue": "Maharashtra Cricket Association Stadium (Pune)",
+"Result": "Gujarat Lions won by 3 wickets",
+"Versus": "Gujarat Lions",
+"Season": "2016",
+"Team": "Rising Pune Supergiant",
+"Date": "29/04/2016",
+"Match": "25th"
+}
+],
+"Overall_Match_Results_RR": [
+{
+"Venue": "Sawai Mansingh Stadium (Jaipur)",
+"Result": "Rajasthan Royals won by 5 wickets",
+"Versus": "Pune Warriors",
+"Season": "2013",
+"Team": "Rajasthan Royals",
+"Date": "05/05/2013",
+"Match": "50th"
+},
+{
+"Venue": "Eden Gardens (Kolkata)",
+"Result": "Kolkata Knight Riders won by 5 wickets",
+"Versus": "Kolkata Knight Riders",
+"Season": "2012",
+"Team": "Rajasthan Royals",
+"Date": "13/04/2012",
+"Match": "15th"
+}
+],
+"Overall_Match_Results_SRH": [
+{
+"Venue": "Arun Jaitley Stadium (Delhi)",
+"Result": "Sunrisers Hyderabad won by 3 wickets",
+"Versus": "Delhi Capitals",
+"Season": "2013",
+"Team": "Sunrisers Hyderabad",
+"Date": "12/04/2013",
+"Match": "14th"
+},
+{
+"Venue": "Rajiv Gandhi International Stadium (Hyderabad)",
+"Result": "Kolkata Knight Riders won by 5 runs",
+"Versus": "Kolkata Knight Riders",
+"Season": "2023",
+"Team": "Sunrisers Hyderabad",
+"Date": "04/05/2023",
+"Match": "47th"
+}
+],
+"PBKS_with_All": [
+{
+"Opponent": "0",
+"Ground": "Mangaung Oval",
+"Total": "1",
+"No Result": "0",
+"Punjab Kings": "1",
+"Against": "Delhi Capitals"
+},
+{
+"Opponent": "6",
+"Ground": "Arun Jaitley Stadium",
+"Total": "12",
+"No Result": "0",
+"Punjab Kings": "6",
+"Against": "Delhi Capitals"
+}
+],
+"PWI_with_All": [
+{
+"Opponent": "1",
+"Ground": "Shaheed Veer Narayan Sing International Stadium",
+"Total": "1",
+"No Result": "0",
+"Pune Warriors": "0",
+"Against": "Delhi Capitals"
+},
+{
+"Opponent": "0",
+"Ground": "JSCA International Stadium Complex",
+"Total": "1",
+"No Result": "0",
+"Pune Warriors": "1",
+"Against": "Kolkata Knight Riders"
+}
+],
+"Player_Impact_2008_2010": [
+{
+"Fifties": "0",
+"Player": "S S Tiwary",
+"Not_Out": "0",
+"Season": "2008",
+"Highest_Score": "17",
+"Runs": "26",
+"Centuries": "0",
+"Matches": "3",
+"Innings": "2",
+"Stumpings": "0",
+"Team": "Mumbai Indians",
+"Average": "13.00",
+"Ducks": "0",
+"Team_Runs_Percentage": "1.25%",
+"Catches": "1",
+"Strike_Rate": "130.00"
+},
+{
+"Fifties": "0",
+"Player": "Y V Takawale",
+"Not_Out": "2",
+"Season": "2008",
+"Highest_Score": "27",
+"Runs": "70",
+"Centuries": "0",
+"Matches": "7",
+"Innings": "4",
+"Stumpings": "1",
+"Team": "Mumbai Indians",
+"Average": "35.00",
+"Ducks": "0",
+"Team_Runs_Percentage": "3.37%",
+"Catches": "10",
+"Strike_Rate": "107.69"
+}
+],
+"Player_Impact_2011_2013": [
+{
+"Fifties": "0",
+"Player": "D H Yagnik",
+"Not_Out": "1",
+"Season": "2013",
+"Highest_Score": "34",
+"Runs": "125",
+"Centuries": "0",
+"Matches": "12",
+"Innings": "9",
+"Stumpings": "1",
+"Team": "Rajasthan Royals",
+"Average": "15.63",
+"Ducks": "1",
+"Team_Runs_Percentage": "4.62%",
+"Catches": "6",
+"Strike_Rate": "130.21"
+},
+{
+"Fifties": "0",
+"Player": "R R Powar",
+"Not_Out": "2",
+"Season": "2011",
+"Highest_Score": "8*",
+"Runs": "11",
+"Centuries": "0",
+"Matches": "5",
+"Innings": "3",
+"Stumpings": "0",
+"Team": "Kochi Tuskers Kerala",
+"Average": "11.00",
+"Ducks": "1",
+"Team_Runs_Percentage": "0.58%",
+"Catches": "0",
+"Strike_Rate": "84.62"
+}
+],
+"Player_Impact_2014_2016": [
+{
+"Fifties": "0",
+"Player": "M J McClenaghan",
+"Not_Out": "2",
+"Season": "2015",
+"Highest_Score": "12*",
+"Runs": "13",
+"Centuries": "0",
+"Matches": "12",
+"Innings": "3",
+"Stumpings": "0",
+"Team": "Mumbai Indians",
+"Average": "13.00",
+"Ducks": "1",
+"Team_Runs_Percentage": "0.48%",
+"Catches": "0",
+"Strike_Rate": ""
+},
+{
+"Fifties": "1",
+"Player": "M Vijay",
+"Not_Out": "0",
+"Season": "2014",
+"Highest_Score": "52",
+"Runs": "207",
+"Centuries": "0",
+"Matches": "11",
+"Innings": "11",
+"Stumpings": "0",
+"Team": "Delhi Capitals",
+"Average": "18.82",
+"Ducks": "1",
+"Team_Runs_Percentage": "9.95%",
+"Catches": "8",
+"Strike_Rate": "107.81"
+}
+],
+"Player_Impact_2017_2019": [
+{
+"Fifties": "0",
+"Player": "D S Kulkarni",
+"Not_Out": "1",
+"Season": "2018",
+"Highest_Score": "3*",
+"Runs": "6",
+"Centuries": "0",
+"Matches": "8",
+"Innings": "2",
+"Stumpings": "0",
+"Team": "Rajasthan Royals",
+"Average": "6.00",
+"Ducks": "0",
+"Team_Runs_Percentage": "0.25%",
+"Catches": "1",
+"Strike_Rate": "85.71"
+},
+{
+"Fifties": "0",
+"Player": "A J Tye",
+"Not_Out": "1",
+"Season": "2017",
+"Highest_Score": "25",
+"Runs": "53",
+"Centuries": "0",
+"Matches": "6",
+"Innings": "3",
+"Stumpings": "0",
+"Team": "Gujarat Lions",
+"Average": "26.50",
+"Ducks": "0",
+"Team_Runs_Percentage": "2.20%",
+"Catches": "0",
+"Strike_Rate": "176.67"
+}
+],
+"Player_Impact_2020_2022": [
+{
+"Fifties": "0",
+"Player": "D J Willey",
+"Not_Out": "0",
+"Season": "2022",
+"Highest_Score": "18",
+"Runs": "18",
+"Centuries": "0",
+"Matches": "4",
+"Innings": "2",
+"Stumpings": "0",
+"Team": "Royal Challengers Bengaluru",
+"Average": "9.00",
+"Ducks": "1",
+"Team_Runs_Percentage": "0.68%",
+"Catches": "1",
+"Strike_Rate": "60.00"
+},
+{
+"Fifties": "2",
+"Player": "Abhishek Sharma",
+"Not_Out": "0",
+"Season": "2022",
+"Highest_Score": "75",
+"Runs": "426",
+"Centuries": "0",
+"Matches": "14",
+"Innings": "14",
+"Stumpings": "0",
+"Team": "Sunrisers Hyderabad",
+"Average": "30.43",
+"Ducks": "1",
+"Team_Runs_Percentage": "19.39%",
+"Catches": "1",
+"Strike_Rate": "133.13"
+}
+],
+"Player_Impact_2023_2024": [
+{
+"Fifties": "0",
+"Player": "N Jagadeesan",
+"Not_Out": "0",
+"Season": "2023",
+"Highest_Score": "36",
+"Runs": "89",
+"Centuries": "0",
+"Matches": "6",
+"Innings": "6",
+"Stumpings": "0",
+"Team": "Kolkata Knight Riders",
+"Average": "14.83",
+"Ducks": "1",
+"Team_Runs_Percentage": "3.61%",
+"Catches": "0",
+"Strike_Rate": "109.88"
+},
+{
+"Fifties": "1",
+"Player": "R A Tripathi",
+"Not_Out": "0",
+"Season": "2024",
+"Highest_Score": "55",
+"Runs": "165",
+"Centuries": "0",
+"Matches": "6",
+"Innings": "6",
+"Stumpings": "0",
+"Team": "Sunrisers Hyderabad",
+"Average": "27.50",
+"Ducks": "0",
+"Team_Runs_Percentage": "5.41%",
+"Catches": "2",
+"Strike_Rate": "143.48"
+}
+],
+"RCB_With_All": [
+{
+"Royal Challengers Bengaluru": "0",
+"Ground": "St George's Park",
+"Total": "1",
+"No Result": "0",
+"Opponent": "1",
+"Against": "Mumbai Indians"
+},
+{
+"Royal Challengers Bengaluru": "1",
+"Ground": "M Chinnaswamy Stadium",
+"Total": "2",
+"No Result": "0",
+"Opponent": "1",
+"Against": "Rising Pune Supergiant"
+}
+],
+"RPS_with_All": [
+{
+"Rising Pune Supergiant": "2",
+"Ground": "Rajiv Gandhi International Stadium",
+"Total": "2",
+"No Result": "0",
+"Opponent": "0",
+"Against": "Sunrisers Hyderabad"
+},
+{
+"Rising Pune Supergiant": "0",
+"Ground": "Punjab Cricket Association IS Bindra Stadium",
+"Total": "1",
+"No Result": "0",
+"Opponent": "1",
+"Against": "Punjab Kings"
+}
+],
+"RR_with_All": [
+{
+"Opponent": "1",
+"Ground": "Mangaung Oval",
+"Total": "1",
+"Rajasthan Royals": "0",
+"No Result": "0",
+"Against": "Delhi Capitals"
+},
+{
+"Opponent": "0",
+"Ground": "Sheikh Zayed Stadium",
+"Total": "1",
+"Rajasthan Royals": "1",
+"No Result": "0",
+"Against": "Punjab Kings"
+}
+],
+"SRH_with_All": [
+{
+"Sunrisers Hyderabad": "1",
+"Ground": "Dubai International Cricket Stadium",
+"Total": "1",
+"No Result": "0",
+"Opponent": "0",
+"Against": "Mumbai Indians"
+},
+{
+"Sunrisers Hyderabad": "8",
+"Ground": "Rajiv Gandhi International Stadium",
+"Total": "9",
+"No Result": "0",
+"Opponent": "1",
+"Against": "Punjab Kings"
+}
+],
+"Scoring_99_an_Innings": [
+{
+"Fours": "6",
+"Venue": "Pune",
+"Player": "Rituraj D Gaikwad",
+"Team": "Chennai",
+"Balls_faced": "57",
+"Opponent": "Hyderabad",
+"Sixes": "6",
+"Runs": "99",
+"Date": "01/05/2022",
+"Strike_Rate": "173.68"
+},
+{
+"Fours": "10",
+"Venue": "Mohali, Chandigarh",
+"Player": "Chris Gayle",
+"Team": "Punjab",
+"Balls_faced": "64",
+"Opponent": "Bengaluru",
+"Sixes": "5",
+"Runs": "99*",
+"Date": "13/04/2019",
+"Strike_Rate": "154.69"
+}
+],
+"Tied_Matches": [
+{
+"Match_Date": "29/04/2014",
+"Teams_Competing": "Kolkata Knight Riders VS Rajasthan Royals",
+"Match_Venue": "Abu Dhabi",
+"Match_Result": "Rajasthan Royals won eliminator"
+},
+{
+"Match_Date": "29/04/2017",
+"Teams_Competing": "Gujarat Lions VS Mumbai Indians",
+"Match_Venue": "Khandheri, Rajkot",
+"Match_Result": "Mumbai Indians won eliminator"
+}
+],
+"Top_10_Partnerships_by_Team": [
+{
+"Opposing_Team": "Gujarat Lions",
+"Batsmen_Involved": "A B de Villiers / Iqbal Abdulla",
+"Batting_Team": "Royal Challengers Bengaluru",
+"Stadium_Name": "M Chinnaswamy Stadium",
+"Wicket_Position": "7th",
+"Match_Date": "24/05/2016",
+"Runs": "91*"
+},
+{
+"Opposing_Team": "Delhi Capitals",
+"Batsmen_Involved": "A D Russell* / C V Varun*",
+"Batting_Team": "Kolkata Knight Riders",
+"Stadium_Name": "Arun Jaitley Stadium",
+"Wicket_Position": "10th",
+"Match_Date": "20/04/2023",
+"Runs": "31"
+}
+],
+"Top_Allrounders": [
+{
+"Innings": "128",
+"Total_Runs": "2525",
+"Total_Wickets": "64",
+"Bowling_Overs": "236.2",
+"Team_Names": "MI, GT",
+"Total_Matches": "137",
+"Batting_Average": "28.69",
+"Allrounder": "Hardik Pandya",
+"Bowling_Average": "33.59"
+},
+{
+"Innings": "90",
+"Total_Runs": "833",
+"Total_Wickets": "150",
+"Bowling_Overs": "569.2",
+"Team_Names": "MI, CSK, KKR",
+"Total_Matches": "163",
+"Batting_Average": "15.72",
+"Allrounder": "Harbhajan Singh",
+"Bowling_Average": "26.97"
+}
+],
+"Top_Scorers_By_Position": [
+{
+"Total_Average": "23.35",
+"Player": "A D Mathews*",
+"Number_of_Runs_in_that_Pos": "376",
+"Position_at": "6",
+"Total_Not_Out": "11",
+"Number_of_Average_in_that_Pos": "19.79",
+"Number_of_Innings_in_that_Pos": "20",
+"Career": "2009-2017",
+"Rank": "14",
+"Teams": "KKR/PWI/DC",
+"Number_of_Not_Out_in_that_Pos": "1",
+"Total_Runs": "724",
+"Total_Innings": "42"
+},
+{
+"Total_Average": "8.95",
+"Player": "P Kumar*",
+"Number_of_Runs_in_that_Pos": "84",
+"Position_at": "8",
+"Total_Not_Out": "21",
+"Number_of_Average_in_that_Pos": "6.46",
+"Number_of_Innings_in_that_Pos": "17",
+"Career": "2008-2017",
+"Rank": "27",
+"Teams": "RCB/KXIP/MI/SRH/GL",
+"Number_of_Not_Out_in_that_Pos": "4",
+"Total_Runs": "340",
+"Total_Innings": "59"
+}
+],
+"Umpire_Data": [
+{
+"Umpire_Name": "MA Gough (ENG)",
+"Span": "2021-2024",
+"Matches": "21"
+},
+{
+"Umpire_Name": "C Shamshuddin (IND)",
+"Span": "2012-2021",
+"Matches": "89"
+}
+],
+"Wicketkeeper_Highest_Scores": [
+{
+"Balls_Faced": "50",
+"Player": "K L Rahul",
+"Match_Venue": "Mumbai",
+"Date": "12/04/2021",
+"Runs": "91",
+"Opponent_Team": "Rajasthan",
+"Strike_Rate": "182.00"
+},
+{
+"Balls_Faced": "55",
+"Player": "Adam Gilchrist",
+"Match_Venue": "Dharamsala",
+"Date": "17/05/2011",
+"Runs": "106",
+"Opponent_Team": "Bengaluru",
+"Strike_Rate": "192.73"
+}
+],
+"Wicketkeeper_Most_Dismissals_Per_Innings": [
+{
+"Player": "Q de Kock",
+"Stumpings": "1",
+"Match_Venue": "Sharjah",
+"Total_Dismissals": "4",
+"Date": "23/10/2020",
+"Catches": "3",
+"Opponent_Team": "Chennai",
+"Team(s)": "Mumbai"
+},
+{
+"Player": "Anuj Rawat",
+"Stumpings": "0",
+"Match_Venue": "Bengaluru, Bangalore",
+"Total_Dismissals": "4",
+"Date": "25/03/2024",
+"Catches": "4",
+"Opponent_Team": "Punjab",
+"Team(s)": "Bengaluru"
+}
+],
+"Wicketkeeper_Overall_Records_with_Stumpings": [
+{
+"Player": "Jos C Buttler",
+"Stumpings": "1",
+"Dismissals_Per_Match": "0.70",
+"Average": "37.50",
+"Runs": "975",
+"Teams_Represented": "MI, RR",
+"Catches": "20",
+"Dismissals": "21",
+"Match": "30"
+},
+{
+"Player": "Henrich Klaasen",
+"Stumpings": "7",
+"Dismissals_Per_Match": "0.67",
+"Average": "44.41",
+"Runs": "977",
+"Teams_Represented": "RR, RCB, SRH",
+"Catches": "13",
+"Dismissals": "20",
+"Match": "30"
+}
+],
+"Yearwise_Highest_Averages": [
+{
+"Fifties": "3",
+"Player": "D A Miller",
+"Not_Out": "5",
+"Highest_Score": "101*",
+"Runs": "418",
+"Centuries": "1",
+"Matches": "12",
+"Innings": "12",
+"Fours": "28",
+"Sixes": "24",
+"Average": "59.71",
+"Teams": "Punjab",
+"Year": "2013",
+"Strike_Rate": "164.57"
+},
+{
+"Fifties": "2",
+"Player": "M P Stoinis",
+"Not_Out": "2",
+"Highest_Score": "124*",
+"Runs": "388",
+"Centuries": "1",
+"Matches": "14",
+"Innings": "14",
+"Fours": "39",
+"Sixes": "16",
+"Average": "32.33",
+"Teams": "Lucknow",
+"Year": "2024",
+"Strike_Rate": "147.53"
+}
+],
+"highest_strike_rate_innings": [
+{
+"Fours": "5",
+"Venue": "Kolkata",
+"Batsman": "Yusuf Pathan",
+"Team": "Kolkata",
+"Balls": "22",
+"Sixes": "7",
+"Opponent": "Hyderabad",
+"Runs": "72",
+"Date": "24/05/2014",
+"Strike_Rate": "327.27"
+},
+{
+"Fours": "9",
+"Venue": "Hyderabad",
+"Batsman": "Travis Head",
+"Team": "Hyderabad",
+"Balls": "24",
+"Sixes": "3",
+"Opponent": "Mumbai",
+"Runs": "62",
+"Date": "27/03/2024",
+"Strike_Rate": "258.33"
+}
+]
+}

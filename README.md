@@ -1,0 +1,47 @@
+# CricBot - IPL chatbot
+
+Ask IPL questions in plain English ("CSK vs MI head to head", "how many sixes has Gayle hit", "best bowlers of 2016").
+
+```
+React UI ──► Gateway /chat (Flask) ──► Rasa NLU/Core ──► Action server ──► Firestore (curated IPL data, 2008-2025)
+ (Firebase Auth)       │                                      └ filters by slots + numeric ranking
+                       └─ no answer? ──► ESPNcricinfo "Ask" endpoint (live / anything not in Firestore)
+```
+
+* **Gateway** (`gateway/`) is the only thing the UI talks to. It tries Rasa first and falls back to ESPN
+  when Rasa has no answer; each browser tab gets its own session id so conversation state never leaks.
+* **Actions** (`actions/`): `actions.py` declares what collection to read and how to phrase a row;
+  `base.py` does slot filtering, numeric ranking (Firestore stores every value as a *string*) and caching;
+  `extract.py` pulls year/team/venue/player out of the message text; `team_actions.py` computes team records
+  from the `*_with_All` and `Overall_Match_Results_*` collections.
+* **ESPN fallback** (`gateway/espn.py`) uses the `/_next/data/<buildId>/` URL; the build id is configurable
+  and re-discovered automatically when ESPN redeploys (HTTP 404).
+
+## Setup (Python 3.8, Rasa 3.6)
+
+```bash
+source CricBot_env/bin/activate
+pip install -r requirements.txt          # pinned to stay compatible with Rasa's TensorFlow/protobuf
+cp .env.example .env                     # then set FIREBASE_CREDENTIALS (service-account JSON, never commit it)
+cp frontend/.env.example frontend/.env   # Firebase web config + REACT_APP_API_URL
+(cd frontend && npm install)
+rasa train                               # needs network once to fetch distilbert
+python run.py                            # rasa + actions + gateway + frontend; logs in ./logs
+```
+
+## Tests
+
+```bash
+pytest                                                          # actions, extraction, gateway, ESPN client (offline)
+rasa data validate
+rasa test nlu --nlu tests/nlu_test.yml --model models/<model>.tar.gz   # held-out intent accuracy
+rasa test core --stories tests/test_stories.yml
+```
+
+`tests/fixtures/firestore_sample.json` holds two real documents per collection; `test_action_contracts.py` checks
+every action's collection and formatter against it, so a renamed column fails CI instead of failing a user.
+
+## Configuration
+
+All settings are environment variables - see `.env.example` (`FIREBASE_CREDENTIALS`, `RASA_URL`, `GATEWAY_PORT`,
+`CORS_ORIGINS`, `ESPN_BUILD_ID`, ...). Nothing secret is committed.

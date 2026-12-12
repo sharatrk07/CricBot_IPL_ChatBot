@@ -1,0 +1,272 @@
+version: "3.1"
+nlu:
+  - intent: ask_most_sixes_all_time
+    examples: |
+      - how many sixes has Shikhar Dhawan hit in ipl
+      - how many sixes has David Warner hit in ipl
+      - how many sixes has KL Rahul hit in ipl
+      - how many sixes has MS Dhoni hit in ipl
+      - how many sixes has Rohit Sharma hit in ipl
+      - how many sixes has AB de Villiers hit in ipl
+      - Yuzvendra Chahal total sixes in ipl
+      - MS Dhoni total sixes in ipl
+      - Jasprit Bumrah total sixes in ipl
+      - MS Dhoni total sixes in ipl
+      - Rohit Sharma total sixes in ipl
+      - Hardik Pandya total sixes in ipl
+      - sixes hit by Hardik Pandya
+      - sixes hit by Rohit Sharma
+      - sixes hit by Lasith Malinga
+      - sixes hit by Rohit Sharma
+      - sixes hit by Hardik Pandya
+      - sixes hit by MS Dhoni
+      - how many sixes did AB de Villiers smash
+      - how many sixes did Lasith Malinga smash
+      - how many sixes did MS Dhoni smash
+      - how many sixes did KL Rahul smash
+      - how many sixes did MS Dhoni smash
+      - how many sixes did Lasith Malinga smash
+      - MS Dhoni six count
+      - David Warner six count
+      - Andre Russell six count
+      - Hardik Pandya six count
+      - David Warner six count
+      - AB de Villiers six count
+  - intent: ask_most_runs_overall
+    examples: |
+      - how many runs has Andre Russell scored in ipl
+      - how many runs has Suresh Raina scored in ipl
+      - how many runs has AB de Villiers scored in ipl
+      - how many runs has Jasprit Bumrah scored in ipl
+      - how many runs has Yuzvendra Chahal scored in ipl
+      - how many runs has AB de Villiers scored in ipl
+      - Rohit Sharma runs in ipl
+      - MS Dhoni runs in ipl
+      - Jasprit Bumrah runs in ipl
+      - Ravindra Jadeja runs in ipl
+      - Hardik Pandya runs in ipl
+      - Shikhar Dhawan runs in ipl
+      - total runs by Sunil Narine
+      - total runs by Sunil Narine
+      - total runs by Yuzvendra Chahal
+      - total runs by Andre Russell
+      - total runs by Lasith Malinga
+      - total runs by Suresh Raina
+      - what are Lasith Malinga's career ipl runs
+      - what are Rohit Sharma's career ipl runs
+      - what are Andre Russell's career ipl runs
+      - what are Ravindra Jadeja's career ipl runs
+      - what are Shikhar Dhawan's career ipl runs
+      - what are Sunil Narine's career ipl runs
+      - Andre Russell run tally
+      - Rohit Sharma run tally
+      - AB de Villiers run tally
+      - Hardik Pandya run tally
+      - Suresh Raina run tally
+      - Shikhar Dhawan run tally
+  - intent: ask_most_wickets_in_ipl
+    examples: |
+      - how many wickets has David Warner taken in ipl
+      - how many wickets has Ravindra Jadeja taken in ipl
+      - how many wickets has Hardik Pandya taken in ipl
+      - how many wickets has MS Dhoni taken in ipl
+      - how many wickets has Rohit Sharma taken in ipl
+      - how many wickets has Shikhar Dhawan taken in ipl
+      - Shikhar Dhawan wickets in ipl
+      - Yuzvendra Chahal wickets in ipl
+      - Ravindra Jadeja wickets in ipl
+      - Sunil Narine wickets in ipl
+      - Rohit Sharma wickets in ipl
+      - Rohit Sharma wickets in ipl
+      - total wickets of Rashid Khan
+      - total wickets of Ravindra Jadeja
+      - total wickets of Rohit Sharma
+      - total wickets of MS Dhoni
+      - total wickets of Andre Russell
+      - total wickets of Sunil Narine
+      - Andre Russell wicket tally in the ipl
+      - KL Rahul wicket tally in the ipl
+      - Yuzvendra Chahal wicket tally in the ipl
+      - Chris Gayle wicket tally in the ipl
+      - Sunil Narine wicket tally in the ipl
+      - Yuzvendra Chahal wicket tally in the ipl
+  - intent: ask_most_centuries
+    examples: |
+      - how many centuries has Suresh Raina scored
+      - how many centuries has AB de Villiers scored
+      - how many centuries has Ravindra Jadeja scored
+      - how many centuries has MS Dhoni scored
+      - how many centuries has Jasprit Bumrah scored
+      - how many centuries has Andre Russell scored
+      - David Warner hundreds in ipl
+      - Lasith Malinga hundreds in ipl
+      - KL Rahul hundreds in ipl
+      - KL Rahul hundreds in ipl
+      - Ravindra Jadeja hundreds in ipl
+      - Rohit Sharma hundreds in ipl
+      - Suresh Raina number of tons
+      - Sunil Narine number of tons
+      - KL Rahul number of tons
+      - Rashid Khan number of tons
+      - David Warner number of tons
+      - Hardik Pandya number of tons
+  - intent: ask_most_fifties
+    examples: |
+      - how many fifties has Rashid Khan scored
+      - how many fifties has Hardik Pandya scored
+      - how many fifties has Yuzvendra Chahal scored
+      - how many fifties has KL Rahul scored
+      - how many fifties has Lasith Malinga scored
+      - how many fifties has David Warner scored
+      - Rohit Sharma half centuries in ipl
+      - Suresh Raina half centuries in ipl
+      - David Warner half centuries in ipl
+      - Lasith Malinga half centuries in ipl
+      - Lasith Malinga half centuries in ipl
+      - Chris Gayle half centuries in ipl
+      - Ravindra Jadeja number of 50s
+      - Suresh Raina number of 50s
+      - Rashid Khan number of 50s
+      - Andre Russell number of 50s
+      - Chris Gayle number of 50s
+      - David Warner number of 50s
+  - intent: ask_head_to_head
+    examples: |
+      - LSG vs Mumbai Indians head to head
+      - GT vs Delhi Capitals head to head
+      - Delhi Capitals vs GT head to head
+      - DC vs Gujarat Titans head to head
+      - Punjab Kings vs Mumbai Indians head to head
+      - Delhi Capitals vs Sunrisers Hyderabad head to head
+      - Sunrisers Hyderabad against Gujarat Titans record
+      - CSK against Chennai Super Kings record
+      - Punjab Kings against KKR record
+      - Punjab Kings against Sunrisers Hyderabad record
+      - KKR against Mumbai Indians record
+      - MI v Chennai Super Kings h2h
+      - Sunrisers Hyderabad v LSG h2h
+      - CSK v SRH h2h
+      - MI v SRH h2h
+      - Chennai Super Kings v DC h2h
+      - MI versus GT head to head record
+      - Delhi Capitals versus CSK head to head record
+      - MI versus CSK head to head record
+      - Delhi Capitals versus DC head to head record
+      - Mumbai Indians versus MI head to head record
+      - GT versus Delhi Capitals head to head record
+      - head to head CSK and MI
+      - head to head Punjab Kings and SRH
+      - head to head Delhi Capitals and LSG
+      - head to head DC and Sunrisers Hyderabad
+      - head to head PBKS and GT
+      - head to head Delhi Capitals and GT
+  - intent: ask_team_overall_record
+    examples: |
+      - Chennai Super Kings overall record
+      - MI overall record
+      - MI overall record
+      - Punjab Kings overall record
+      - Chennai Super Kings overall record
+      - Chennai Super Kings overall record
+      - how many matches has Chennai Super Kings won
+      - how many matches has Chennai Super Kings won
+      - how many matches has PBKS won
+      - how many matches has MI won
+      - how many matches has DC won
+      - how many matches has MI won
+      - Gujarat Titans win percentage in ipl
+      - GT win percentage in ipl
+      - Gujarat Titans win percentage in ipl
+      - PBKS win percentage in ipl
+      - Chennai Super Kings win percentage in ipl
+      - Punjab Kings win percentage in ipl
+      - how good is Gujarat Titans in the ipl
+      - how good is DC in the ipl
+      - how good is Mumbai Indians in the ipl
+      - how good is CSK in the ipl
+      - how good is SRH in the ipl
+      - how good is Mumbai Indians in the ipl
+      - GT win loss record
+      - DC win loss record
+      - Gujarat Titans win loss record
+      - Mumbai Indians win loss record
+      - CSK win loss record
+      - KKR win loss record
+  - intent: ask_player_impact_by_season
+    examples: |
+      - Andre Russell performance in 2012
+      - Rashid Khan performance in 2021
+      - Suresh Raina performance in 2021
+      - Lasith Malinga performance in 2021
+      - Lasith Malinga performance in 2017
+      - Lasith Malinga performance in 2023
+      - how did Lasith Malinga do in 2017
+      - how did Ravindra Jadeja do in 2021
+      - how did Chris Gayle do in 2009
+      - how did Rashid Khan do in 2024
+      - how did Rashid Khan do in 2017
+      - how did Yuzvendra Chahal do in 2024
+      - Yuzvendra Chahal stats in the 2021 season
+      - Rohit Sharma stats in the 2017 season
+      - AB de Villiers stats in the 2017 season
+      - Ravindra Jadeja stats in the 2017 season
+      - Shikhar Dhawan stats in the 2017 season
+      - Ravindra Jadeja stats in the 2009 season
+      - what did Ravindra Jadeja score in ipl 2021
+      - what did Rohit Sharma score in ipl 2012
+      - what did KL Rahul score in ipl 2017
+      - what did Ravindra Jadeja score in ipl 2014
+      - what did Hardik Pandya score in ipl 2021
+      - what did Rohit Sharma score in ipl 2023
+  - intent: ask_bowler_impact_by_year
+    examples: |
+      - top bowlers of 2024
+      - top bowlers of 2023
+      - top bowlers of 2012
+      - top bowlers of 2014
+      - top bowlers of 2014
+      - top bowlers of 2014
+      - best bowling figures in 2009
+      - best bowling figures in 2014
+      - best bowling figures in 2024
+      - best bowling figures in 2014
+      - best bowling figures in 2024
+      - best bowling figures in 2021
+      - who took the most wickets in 2014
+      - who took the most wickets in 2014
+      - who took the most wickets in 2009
+      - who took the most wickets in 2009
+      - who took the most wickets in 2012
+      - who took the most wickets in 2014
+      - leading wicket takers of ipl 2023
+      - leading wicket takers of ipl 2017
+      - leading wicket takers of ipl 2017
+      - leading wicket takers of ipl 2009
+      - leading wicket takers of ipl 2019
+      - leading wicket takers of ipl 2017
+  - intent: ask_team_ground_performance
+    examples: |
+      - PBKS record at Mohali
+      - SRH record at Jaipur
+      - Delhi Capitals record at Eden Gardens
+      - PBKS record at Mohali
+      - LSG record at Jaipur
+      - DC record at Wankhede
+      - how does Gujarat Titans perform at Eden Gardens
+      - how does Chennai Super Kings perform at Kotla
+      - how does Delhi Capitals perform at Jaipur
+      - how does Mumbai Indians perform at Chinnaswamy
+      - how does Punjab Kings perform at Mohali
+      - how does DC perform at Mohali
+      - DC at Mohali win loss record
+      - Mumbai Indians at Wankhede win loss record
+      - Punjab Kings at Chinnaswamy win loss record
+      - KKR at Chepauk win loss record
+      - Delhi Capitals at Wankhede win loss record
+      - KKR at Jaipur win loss record
+      - DC results in Chepauk
+      - DC results in Chinnaswamy
+      - Delhi Capitals results in Kotla
+      - MI results in Mohali
+      - CSK results in Eden Gardens
+      - Sunrisers Hyderabad results in Mohali

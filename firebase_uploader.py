@@ -1,55 +1,48 @@
+"""Upload a JSON array of documents to a Firestore collection.
+
+    python firebase_uploader.py Most_Wickets_Innings.json            # collection = file name
+    python firebase_uploader.py data.json --collection My_Collection --replace
+"""
+import argparse
 import json
-import chardet
-import firebase_admin
-from firebase_admin import credentials, firestore
-import os
+import sys
+from pathlib import Path
 
-# Update this path to the correct location of your service account key
-service_account_path = "serviceAccountKey.json"
+import settings
+from actions.firestore_client import get_db
 
-# Update this path to the correct location of your JSON dataset
-json_file = "Most_Wickets_Innings.json"
+BATCH = 400  # Firestore limit is 500 writes per batch
 
-if not os.path.exists(service_account_path):
-    print(f"Error: Service account key not found at {service_account_path}")
-    exit(1)
 
-if not os.path.exists(json_file):
-    print(f"Error: JSON file not found at {json_file}")
-    exit(1)
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("json_file", type=Path)
+    parser.add_argument("--collection", help="target collection (default: file name without extension)")
+    parser.add_argument("--replace", action="store_true", help="delete existing documents first")
+    args = parser.parse_args()
 
-cred = credentials.Certificate(service_account_path)
-if not firebase_admin._apps:
-    firebase_admin.initialize_app(cred)
+    try:
+        data = json.loads(args.json_file.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError) as exc:
+        print("cannot read %s: %s" % (args.json_file, exc), file=sys.stderr)
+        return 1
+    if not isinstance(data, list) or not all(isinstance(d, dict) for d in data):
+        print("JSON must be a list of objects", file=sys.stderr)
+        return 1
 
-db = firestore.client()
+    db = get_db()
+    ref = db.collection(args.collection or args.json_file.stem)
+    if args.replace:
+        for doc in ref.stream():
+            doc.reference.delete()
+    for start in range(0, len(data), BATCH):
+        batch = db.batch()
+        for doc in data[start:start + BATCH]:
+            batch.set(ref.document(), doc)
+        batch.commit()
+    print("uploaded %d documents to %s" % (len(data), ref.id))
+    return 0
 
-with open(json_file, "rb") as f:
-    data_bytes = f.read()
 
-if not data_bytes.strip():
-    print("Error: JSON file is empty.")
-    exit(1)
-
-detected = chardet.detect(data_bytes)
-encoding = detected.get("encoding") or "utf-8"
-data_str = data_bytes.decode(encoding, errors="ignore")
-
-try:
-    data = json.loads(data_str)
-except json.JSONDecodeError as e:
-    print(f"JSON Decode Error: {e}")
-    exit(1)
-
-if not isinstance(data, list):
-    print("Error: JSON file should contain a list of documents.")
-    exit(1)
-
-collection_ref = db.collection("Most_Wickets_Innings")
-for doc in data:
-    if isinstance(doc, dict):
-        collection_ref.add(doc)
-    else:
-        print(f"Skipping invalid document: {doc}")
-
-print("Data upload complete.")
+if __name__ == "__main__":
+    sys.exit(main())

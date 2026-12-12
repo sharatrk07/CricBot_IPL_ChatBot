@@ -39,6 +39,11 @@ nlu:
       - appreciate it
       - that was helpful, thanks
       - great help, thanks
+      - thank you so much
+      - thx
+      - appreciate it
+      - much appreciated
+      - great, thanks
 
   - intent: help
     examples: |
@@ -83,7 +88,6 @@ nlu:
       - how are things?
       - how are you doing today?
       - how's your day?
-      - doing well?
 
   - intent: mood_great
     examples: |
@@ -118,12 +122,16 @@ nlu:
       - Hey
       - Good morning
       - Good evening
-      - How are you?
       - Hello there
       - Hi bot
       - Hey cricket bot
       - Greetings
       - What's up
+      - good afternoon bot
+      - good day
+      - yo
+      - hiya
+      - morning
 
   - intent: goodbye
     examples: |
@@ -558,6 +566,11 @@ nlu:
       - Record holders for most IPL fifties
       - Who has scored the most half-centuries in IPL?
       - Record holder for most IPL fifties
+      - who has hit the most 50s in ipl
+      - most half-centuries by a batsman in the ipl
+      - highest number of fifties in ipl history
+      - which player has scored the most 50 plus scores
+      - top fifty makers in the ipl
 
   - intent: ask_most_runs_2008_2024
     examples: |
@@ -964,7 +977,6 @@ nlu:
       - What are Virat Kohli's overall IPL stats?
       - Give me MS Dhoni's complete IPL record
       - Which player has scored the most centuries?
-      - Who has the highest strike rate in IPL?
       - How many runs did AB de Villiers score in IPL?
       - What percentage of CSK's runs has MS Dhoni scored?
       - Complete batting and bowling figures for all players
@@ -1099,6 +1111,11 @@ nlu:
       - Most successful yorker specialists by season
       - Who was the leading wicket‑taker in IPL 2015?
       - Which bowler topped the economy charts in IPL 2018?
+      - best bowlers of 2016
+      - who took the most wickets in 2022
+      - bumrah's wickets in 2021
+      - leading bowlers in the 2019 season
+      - top bowling performers of ipl 2024
 
   - intent: ask_most_4_wickets_innings
     examples: |
@@ -1386,6 +1403,11 @@ nlu:
       - Record low scores in IPL history
       - Which team has the lowest total ever in IPL?
       - List matches where a team was all out for under 80 runs
+      - lowest total in ipl history
+      - what is the smallest team score in the ipl
+      - which team got bowled out for the least runs
+      - worst batting collapse total in ipl
+      - minimum score by a team in ipl
 
   - intent: ask_lowest_scores_teamwise
     examples: |
@@ -1523,6 +1545,11 @@ nlu:
       - Mumbai Indians' record against all teams
       - Compare win-loss between MI and RR
       - Full head-to-head stats of DC vs PBKS
+      - rcb versus kkr head to head
+      - what is the h2h between csk and mi
+      - how many matches has delhi won against punjab
+      - who leads the rivalry between mumbai and chennai
+      - kkr vs srh record against each other
 
   - intent: ask_most_successful_team
     examples: |
@@ -1712,6 +1739,11 @@ nlu:
       - Most valuable players of IPL 2022
       - Top run-scorer in IPL 2010 season
       - Leading wicket-taker in IPL 2018
+      - how did rohit sharma do in 2019
+      - kohli stats for the 2016 season
+      - show dhoni's performance in 2018
+      - what did gayle score in the 2012 ipl
+      - player performance in season 2020
 
   - intent: ask_wicketkeeper_highest_scores
     examples: |

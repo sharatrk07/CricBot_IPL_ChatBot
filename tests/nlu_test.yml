@@ -1,0 +1,105 @@
+# Held-out NLU evaluation: natural phrasings that are NOT in data/nlu.yml.
+#   rasa test nlu --nlu tests/nlu_test.yml --model models/cricbot-2026.tar.gz
+version: "3.1"
+nlu:
+  - intent: greet
+    examples: |
+      - hey there
+      - good afternoon
+  - intent: goodbye
+    examples: |
+      - talk to you soon
+      - catch you tomorrow
+  - intent: thankyou
+    examples: |
+      - thank you very much
+      - cheers mate
+  - intent: ask_capabilities
+    examples: |
+      - what all can you do
+  - intent: ask_most_runs_overall
+    examples: |
+      - who is the leading run scorer in ipl history
+      - highest run getter of all time in the ipl
+  - intent: ask_most_sixes_all_time
+    examples: |
+      - who has smashed the most sixes ever in the ipl
+      - top six hitters in ipl history
+  - intent: ask_most_centuries
+    examples: |
+      - who has the most hundreds in ipl
+  - intent: ask_most_fifties
+    examples: |
+      - which batter has the most half centuries in the ipl
+  - intent: ask_most_wickets_in_ipl
+    examples: |
+      - who has taken the most wickets in ipl history
+      - leading wicket taker of all time
+  - intent: ask_most_economical
+    examples: |
+      - which bowlers have the best economy rates in ipl
+  - intent: ask_ipl_hat_tricks
+    examples: |
+      - which bowlers have taken a hat-trick in the ipl
+  - intent: ask_fastest_centuries
+    examples: |
+      - who scored the fastest hundred in ipl
+  - intent: ask_fastest_fifties
+    examples: |
+      - quickest fifty in ipl history
+  - intent: ask_head_to_head
+    examples: |
+      - csk vs mi head to head record
+      - how many times has rcb beaten kkr
+  - intent: ask_team_overall_record
+    examples: |
+      - what is the overall record of rajasthan royals
+  - intent: ask_most_successful_team
+    examples: |
+      - which team has won the most ipl titles
+  - intent: ask_ipl_points_table
+    examples: |
+      - show me the final points table of 2019
+  - intent: ask_highest_scores
+    examples: |
+      - what is the highest team total in ipl
+  - intent: ask_lowest_scores_ipl
+    examples: |
+      - what is the lowest score ever recorded in ipl
+  - intent: ask_umpire_data
+    examples: |
+      - who has umpired the most ipl matches
+  - intent: ask_cap_holders
+    examples: |
+      - who won the orange cap in 2016
+      - purple cap winners by year
+  - intent: ask_top_allrounders
+    examples: |
+      - who are the best all rounders in ipl
+  - intent: ask_highest_catches
+    examples: |
+      - who has taken the most catches in ipl
+  - intent: ask_tied_matches
+    examples: |
+      - list the ipl matches that ended in a tie
+  - intent: ask_player_impact_by_season
+    examples: |
+      - how did kohli perform in the 2016 season
+  - intent: ask_bowler_impact_by_year
+    examples: |
+      - top wicket takers of 2023
+  - intent: ask_ipl_captains_records
+    examples: |
+      - which captain has the best win record in ipl
+  - intent: ask_most_sixes_all_time
+    examples: |
+      - how many sixes has Jos Buttler hit in the ipl
+  - intent: ask_most_runs_overall
+    examples: |
+      - how many runs has virat kohli scored in ipl
+  - intent: ask_head_to_head
+    examples: |
+      - rajasthan royals against kolkata knight riders head to head
+  - intent: ask_player_impact_by_season
+    examples: |
+      - jos buttler stats in the 2022 season
