@@ -32,8 +32,8 @@ class FakeEspn:
         return self.rows, None
 
 
-def client(rasa, espn, local=lambda text: None):
-    return create_app(rasa, espn, local).test_client()
+def client(rasa, espn, local=lambda text: None, warehouse=lambda text: None):
+    return create_app(rasa, espn, local, warehouse).test_client()
 
 
 def post(c, **body):
@@ -124,3 +124,11 @@ def test_failure_message_names_the_real_cause(monkeypatch, error, expected):
     assert expected in r.json["text"]
     r = post(client(FakeRasa(), FakeEspn([])), message="most sixes in ipl")
     assert expected in r.json["text"]
+
+
+def test_database_answer_comes_first_without_calling_rasa():
+    rasa = FakeRasa(["from rasa"])
+    reply = {"text": "t", "table": [{"Name": "V Kohli"}], "title": "Most runs"}
+    r = post(client(rasa, FakeEspn(), warehouse=lambda text: reply), message="most runs")
+    assert r.json["source"] == "warehouse" and r.json["data"][0]["row"] == {"Name": "V Kohli"}
+    assert rasa.calls == []

@@ -1,7 +1,7 @@
-"""Single entry point for the UI: Rasa (curated Firestore answers) first, ESPN Ask second.
+"""Single entry point for the UI: ball-by-ball database, then Rasa / Firestore, then ESPN Ask.
 
 POST /chat {"message": "...", "session_id": "..."} ->
-    {"source": "rasa"|"espn"|"none", "type": "text"|"table", "text": "...", "data": [{row, filters}]}
+    {"source": "warehouse"|"rasa"|"firestore"|"espn"|"none", "type": "text"|"table", "text": "...", "data": [{row, filters}]}
 GET  /health
 """
 import logging
@@ -16,6 +16,16 @@ from flask_cors import CORS
 import settings
 from gateway.espn import EspnClient, EspnError
 from gateway.rasa_client import RasaClient, is_fallback, split_reply
+
+
+def _warehouse_answer(text: str):
+    """Ball-by-ball database; None when it is not built or does not cover the question."""
+    try:
+        from stats import answers
+        return answers.answer(text)
+    except Exception:
+        logger.exception("warehouse answer failed")
+        return None
 
 
 def _local_answer(text: str):
@@ -54,7 +64,8 @@ def _database_problem() -> Optional[str]:
     return DB_QUOTA if ("429" in err or "uota" in err or "ResourceExhausted" in err) else DB_DOWN
 
 
-def create_app(rasa: Optional[RasaClient] = None, espn: Optional[EspnClient] = None, local=_local_answer) -> Flask:
+def create_app(rasa: Optional[RasaClient] = None, espn: Optional[EspnClient] = None, local=_local_answer,
+               warehouse=_warehouse_answer) -> Flask:
     app = Flask(__name__)
     CORS(app, resources={r"/*": {"origins": settings.CORS_ORIGINS}})
     rasa = rasa or RasaClient()
@@ -75,6 +86,12 @@ def create_app(rasa: Optional[RasaClient] = None, espn: Optional[EspnClient] = N
             return jsonify({"error": "message too long (max %d characters)" % MAX_MESSAGE_LEN}), 400
         # Per-session id so Rasa slots never leak between users.
         session = _SESSION_RE.sub("", str(payload.get("session_id") or ""))[:64] or uuid.uuid4().hex
+
+        reply = warehouse(message)
+        if reply:
+            if reply.get("table"):
+                return _table_response("warehouse", reply["table"], reply.get("title") or "")
+            return jsonify({"source": "warehouse", "type": "text", "text": reply["text"]})
 
         try:
             texts, table = split_reply(rasa.reply(session, message))

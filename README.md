@@ -46,7 +46,7 @@ every action's collection and formatter against it, so a renamed column fails CI
 All settings are environment variables - see `.env.example` (`FIREBASE_CREDENTIALS`, `RASA_URL`, `GATEWAY_PORT`,
 `CORS_ORIGINS`, `ESPN_BUILD_ID`, ...). Nothing secret is committed.
 
-## Ball-by-ball database (not yet used by the chatbot)
+## Ball-by-ball database
 
 ```bash
 python -m stats.build --download   # latest Cricsheet IPL archive -> warehouse/cricbot.db
@@ -56,3 +56,14 @@ python -m stats.checks             # consistency + known-figure checks
 Both `warehouse/` files are git-ignored. Data from [Cricsheet](https://cricsheet.org), used under the
 [ODC Attribution License](https://opendatacommons.org/licenses/by/1-0/). Super overs are excluded from
 player statistics; franchise renames (e.g. Delhi Daredevils -> Delhi Capitals) are merged.
+
+When the database has been built, the gateway answers these from it before asking Rasa:
+
+- run, six, four and wicket leaders ("top 10 run scorers in 2026", "most wickets against MI")
+- one player's batting or bowling record ("Kohli runs in 2016", "Bumrah wickets")
+- top innings ("Raina top 5 highest scores")
+- batter against bowler ("Kohli vs Bumrah")
+
+It answers only when it understands every word of the question; anything else goes to Rasa,
+Firestore and ESPN as before. Player nicknames are listed in `stats/answers.py` (`ALIASES`).
+Without the database the chatbot still works.
