@@ -67,3 +67,10 @@ When the database has been built, the gateway answers these from it before askin
 It answers only when it understands every word of the question; anything else goes to Rasa,
 Firestore and ESPN as before. Player nicknames are listed in `stats/answers.py` (`ALIASES`).
 Without the database the chatbot still works.
+
+## Small talk and suggestions
+
+`gateway/smalltalk.py` answers everyday messages ("hi, how are you?") with set replies before Rasa is
+asked, and handles a greeting followed by a question ("hey, most sixes in IPL?"). Add phrasings to
+`RULES` there. Small talk and unanswered questions show clickable suggestions (`SUGGESTIONS` in
+`gateway/app.py`).

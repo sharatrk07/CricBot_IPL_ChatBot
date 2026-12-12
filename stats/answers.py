@@ -36,6 +36,28 @@ ALIASES = {
     "sehwag": "V Sehwag", "jadeja": "RA Jadeja", "dwayne bravo": "DJ Bravo", "bravo": "DJ Bravo",
 }
 
+# The database holds scorecard names ("MS Dhoni"); full names for well-known players.
+FULL_NAMES = {
+    "MS Dhoni": "Mahendra Singh Dhoni", "V Kohli": "Virat Kohli", "RG Sharma": "Rohit Gurunath Sharma",
+    "SK Raina": "Suresh Kumar Raina", "KL Rahul": "Kannaur Lokesh Rahul",
+    "AB de Villiers": "Abraham Benjamin de Villiers", "CH Gayle": "Christopher Henry Gayle",
+    "DA Warner": "David Andrew Warner", "JJ Bumrah": "Jasprit Jasbirsingh Bumrah",
+    "HH Pandya": "Hardik Himanshu Pandya", "KH Pandya": "Krunal Himanshu Pandya",
+    "RA Jadeja": "Ravindrasinh Anirudhsinh Jadeja", "R Ashwin": "Ravichandran Ashwin",
+    "SA Yadav": "Suryakumar Ashok Yadav", "YS Chahal": "Yuzvendra Singh Chahal",
+    "DJ Bravo": "Dwayne John Bravo", "V Sehwag": "Virender Sehwag", "G Gambhir": "Gautam Gambhir",
+    "S Dhawan": "Shikhar Dhawan", "SV Samson": "Sanju Viswanath Samson", "RR Pant": "Rishabh Rajendra Pant",
+    "AD Russell": "Andre Dwayne Russell", "JC Buttler": "Joseph Charles Buttler",
+    "SP Narine": "Sunil Philip Narine", "SL Malinga": "Separamadu Lasith Malinga",
+    "SS Iyer": "Shreyas Santosh Iyer", "AM Rahane": "Ajinkya Madhukar Rahane",
+}
+
+# Chat spellings.
+SHORTHAND = {"wt": "what", "wat": "what", "wht": "what", "whats": "what", "whos": "who", "fullform": "full form",
+             "fullname": "full name", "abt": "about", "plz": "please", "pls": "please"}
+# Words that may surround a name in "what is the full form of X" / "who is X".
+PROFILE_WORDS = set("who what is the of full form name me tell about please can you give".split())
+
 # Words that carry no extra condition. A word outside this set (and not a player, team or
 # season) means the question asks for something this module cannot work out.
 FILLER = set("""
@@ -374,12 +396,52 @@ def _route(db, q: _Question) -> Optional[Dict[str, Any]]:
     return None
 
 
+def _expand(text: str) -> str:
+    low = re.sub(r"['’]s\b", "", text.lower()).replace("'", "").replace("’", "")  # "Dhoni's" -> "dhoni"
+    return " ".join(SHORTHAND.get(w, w) for w in re.findall(r"[a-z0-9]+", low))
+
+
+def profile(db, text: str) -> Optional[Dict[str, Any]]:
+    """"MS Dhoni full form", "who is Kohli" or just a player's name."""
+    words = text.split()
+    full, surnames = _player_index(db)
+    q = _Question()
+    left = _find_players([w for w in words if w not in PROFILE_WORDS], full, surnames, q)
+    if left or len(q.players) + bool(q.ambiguous) != 1:
+        return None
+    if q.ambiguous:
+        return {"text": "Which %s do you mean: %s?" % (q.ambiguous_word, ", ".join(q.ambiguous)),
+                "table": None, "title": None}
+    pid = q.players[0]
+    name = _name(db, pid)
+    buttons = ["%s stats" % name, "%s top 5 highest scores" % name]
+    if re.search(r"\bfull (?:form|name)\b", text):
+        said = ("%s's full name is %s. 🏏 Want to see their numbers?" % (name, FULL_NAMES[name])
+                if name in FULL_NAMES else
+                "I only have the scorecard name, %s, not the full name. I do have their numbers, though!" % name)
+        return {"text": said, "table": None, "title": None, "suggestions": buttons}
+    matches, first, last = db.execute(
+        "SELECT COUNT(*), MIN(m.season), MAX(m.season) FROM appearances a JOIN matches m ON m.id = a.match_id "
+        "WHERE a.player_id = ?", (pid,)).fetchone()
+    runs = db.execute("SELECT SUM(runs) FROM batting_innings WHERE player_id = ?", (pid,)).fetchone()[0]
+    wickets = db.execute("SELECT SUM(wickets) FROM bowling_innings WHERE player_id = ?", (pid,)).fetchone()[0]
+    who = "%s (%s)" % (FULL_NAMES[name], name) if FULL_NAMES.get(name, name) != name else name
+    years = str(first) if first == last else "%d to %d" % (first, last)
+    return {"text": "%s played %d IPL matches from %s, with %d runs and %d wickets. "
+                    "What would you like to see next?" % (who, matches, years, runs or 0, wickets or 0),
+            "table": None, "title": None, "suggestions": buttons}
+
+
 def answer(text: str, database: Path = DATABASE) -> Optional[Dict[str, Any]]:
     """{text, table, title} for a question this database covers, else None."""
     if not database.exists():
         return None
     db = _connect(database)
     try:
+        text = _expand(text) if not re.search(r"\d", text) else text
+        reply = None if re.search(r"\d", text) else profile(db, text)
+        if reply:
+            return reply
         q = parse(db, text)
         return _route(db, q) if q else None
     finally:

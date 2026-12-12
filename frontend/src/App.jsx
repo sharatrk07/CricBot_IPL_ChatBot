@@ -32,27 +32,24 @@ function App() {
   const [isTyping, setIsTyping] = useState(false)
   const inputRef = useRef(null)
   const messagesEndRef = useRef(null)
-  const messagesContainerRef = useRef(null)
   const abortControllerRef = useRef(null)
 
+  // Keep the message box ready: after login, and after each reply (it is disabled while the bot types,
+  // which drops focus).
   useEffect(() => {
-    if (inputRef.current) inputRef.current.focus()
-  }, [])
+    if (isLoggedIn && !isTyping) inputRef.current?.focus({ preventScroll: true })
+  }, [isLoggedIn, isTyping])
 
+  // Typing after clicking elsewhere on the page goes to the message box too.
   useEffect(() => {
-    const handleScroll = () => {
-      if (messagesContainerRef.current) {
-        const { scrollTop, scrollHeight, clientHeight } = messagesContainerRef.current
-        const isAtBottom = scrollHeight - scrollTop - clientHeight < 100
-        setShowScrollButton(!isAtBottom)
+    const focusOnType = (e) => {
+      const inField = ["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName)
+      if (!inField && e.key.length === 1 && e.key !== " " && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        inputRef.current?.focus({ preventScroll: true })
       }
     }
-
-    const container = messagesContainerRef.current
-    if (container) {
-      container.addEventListener("scroll", handleScroll)
-      return () => container.removeEventListener("scroll", handleScroll)
-    }
+    window.addEventListener("keydown", focusOnType)
+    return () => window.removeEventListener("keydown", focusOnType)
   }, [])
 
   useEffect(() => {
@@ -68,14 +65,18 @@ function App() {
     }
   }, [])
 
+  // Offer the "Latest message" button once the user has scrolled up from the end.
+  const handleScroll = (e) => {
+    const { scrollTop, scrollHeight, clientHeight } = e.currentTarget
+    setShowScrollButton(scrollHeight - scrollTop - clientHeight > 100)
+  }
+
   const scrollToBottom = () => {
     if (messagesEndRef.current) {
       messagesEndRef.current.scrollIntoView({
         behavior: "smooth",
         block: "end",
       })
-      // Hide scroll button after scrolling
-      setTimeout(() => setShowScrollButton(false), 500)
     }
   }
 
@@ -100,15 +101,17 @@ function App() {
         { message: prompt, session_id: getSessionId() },
         { signal, timeout: REQUEST_TIMEOUT_MS },
       )
+      if (data.prefix) addBotMessage({ content: data.prefix, isTable: false })
       if (data.type === "table" && Array.isArray(data.data) && data.data.length > 0) {
         addBotMessage({ content: data.data, isTable: true })
       } else {
-        addBotMessage({ content: data.text || NO_ANSWER_TEXT, isTable: false })
+        addBotMessage({ content: data.text || NO_ANSWER_TEXT, isTable: false, suggestions: data.suggestions })
       }
     } catch (error) {
       if (!axios.isCancel(error)) {
         console.error("Chat request failed:", error)
-        addBotMessage({ content: error.response?.data?.text || NO_ANSWER_TEXT, isTable: false })
+        const data = error.response?.data
+        addBotMessage({ content: data?.text || NO_ANSWER_TEXT, isTable: false, suggestions: data?.suggestions })
       }
     } finally {
       if (!signal.aborted) {
@@ -243,7 +246,7 @@ function App() {
       )}
 
       {!showGreeting && (
-        <main className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-900" ref={messagesContainerRef}>
+        <main className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-900" onScroll={handleScroll}>
           {messages.map((msg, idx) => {
             if (msg.sender === "user") {
               return (
@@ -322,8 +325,22 @@ function App() {
                       </svg>
                     </div>
                   </div>
-                  <div className="bg-gray-700 text-white p-3 rounded-lg max-w-[75%] md:max-w-[60%] shadow-md">
-                    {msg.content}
+                  <div className="flex flex-col items-start max-w-[75%] md:max-w-[60%]">
+                    <div className="bg-gray-700 text-white p-3 rounded-lg shadow-md">{msg.content}</div>
+                    {msg.suggestions && (
+                      <div className="flex flex-wrap gap-2 mt-2">
+                        {msg.suggestions.map((suggestion) => (
+                          <button
+                            key={suggestion}
+                            onClick={() => getData(suggestion)}
+                            disabled={isTyping}
+                            className="px-3 py-1 rounded-full border border-gray-600 text-sm text-gray-200 hover:bg-gray-700 transition-colors disabled:opacity-50"
+                          >
+                            {suggestion}
+                          </button>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
               )
@@ -360,32 +377,28 @@ function App() {
         </main>
       )}
 
-      {showScrollButton && !showGreeting && (
-        <div className="fixed bottom-24 left-1/2 transform -translate-x-1/2 z-10">
+      <footer className="relative p-4 md:p-6 bg-gray-800 shadow-inner">
+        {showScrollButton && !showGreeting && (
           <button
-            className="p-3 rounded-full bg-gray-600 text-white shadow-lg hover:bg-gray-500 transition-colors flex items-center justify-center animate-bounce"
             onClick={scrollToBottom}
-            aria-label="Scroll to bottom"
+            className="absolute -top-12 left-1/2 transform -translate-x-1/2 z-10 flex items-center gap-2 px-4 py-2 rounded-full bg-gray-600 text-white text-sm shadow-lg hover:bg-gray-500 transition-colors"
+            aria-label="Go to latest message"
           >
-            {/* Standard arrow down SVG icon */}
-            <svg 
-              xmlns="http://www.w3.org/2000/svg" 
-              width="24" 
-              height="24" 
-              viewBox="0 0 24 24" 
-              fill="none" 
-              stroke="currentColor" 
-              strokeWidth="2" 
-              strokeLinecap="round" 
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
               strokeLinejoin="round"
             >
               <polyline points="6 9 12 15 18 9"></polyline>
             </svg>
+            Latest message
           </button>
-        </div>
-      )}
-
-      <footer className="p-4 md:p-6 bg-gray-800 shadow-inner">
+        )}
         <div className="flex items-center gap-3 bg-gray-700 rounded-xl p-2 shadow-inner">
           <input
             type="text"

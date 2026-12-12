@@ -66,7 +66,7 @@ def test_no_data_is_said_plainly(ask):
 
 @pytest.mark.parametrize("text", [
     "most runs conceded", "most runs as captain", "most sixes in an innings", "fastest fifty",
-    "Kohli runs at Wankhede", "Kohli strike rate", "csk vs mi", "CSK highest score", "who is Kohli",
+    "Kohli runs at Wankhede", "Kohli strike rate", "csk vs mi", "CSK highest score", "Kohli full form in 2016",
     "points table 2016", "most runs in 2016 and 2017", "hi",
 ])
 def test_questions_it_does_not_fully_understand_are_left_alone(ask, text):
@@ -75,3 +75,19 @@ def test_questions_it_does_not_fully_understand_are_left_alone(ask, text):
 
 def test_missing_database_is_ignored(tmp_path):
     assert answers.answer("most sixes", tmp_path / "none.db") is None
+
+
+@pytest.mark.parametrize("text", ["Bumrah fullform wt", "Virat Kohli's full name", "Kohli’s full form", "wt is the full form of Rohit Sharma"])
+def test_full_name_questions(ask, text):
+    said = ask(text)["text"]
+    assert "full name" in said
+
+
+def test_who_is_and_a_bare_name_give_a_summary(ask):
+    for text in ("who is Kohli", "Kohli"):
+        assert "Virat Kohli (V Kohli) played 1 IPL matches" in ask(text)["text"]
+
+
+def test_player_replies_offer_buttons_that_work(ask):
+    for button in ask("Kohli full name")["suggestions"]:
+        assert ask(button)["table"]

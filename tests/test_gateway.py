@@ -78,8 +78,8 @@ def test_invalid_messages_are_rejected(body):
 def test_session_ids_are_sanitised_and_generated_when_missing():
     rasa = FakeRasa(["ok"])
     c = client(rasa, FakeEspn())
-    post(c, message="hi", session_id="../../etc passwd")
-    post(c, message="hi")
+    post(c, message="x y", session_id="../../etc passwd")
+    post(c, message="x y")
     assert rasa.calls[0][0] == "etcpasswd"
     assert len(rasa.calls[1][0]) == 32
 
