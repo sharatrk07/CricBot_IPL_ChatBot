@@ -45,3 +45,14 @@ every action's collection and formatter against it, so a renamed column fails CI
 
 All settings are environment variables - see `.env.example` (`FIREBASE_CREDENTIALS`, `RASA_URL`, `GATEWAY_PORT`,
 `CORS_ORIGINS`, `ESPN_BUILD_ID`, ...). Nothing secret is committed.
+
+## Ball-by-ball database (not yet used by the chatbot)
+
+```bash
+python -m stats.build --download   # latest Cricsheet IPL archive -> warehouse/cricbot.db
+python -m stats.checks             # consistency + known-figure checks
+```
+
+Both `warehouse/` files are git-ignored. Data from [Cricsheet](https://cricsheet.org), used under the
+[ODC Attribution License](https://opendatacommons.org/licenses/by/1-0/). Super overs are excluded from
+player statistics; franchise renames (e.g. Delhi Daredevils -> Delhi Capitals) are merged.
